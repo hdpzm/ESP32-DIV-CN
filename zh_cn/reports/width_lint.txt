@@ -82,5 +82,6 @@ WIDE font2: 108px > 100px  X SD init failed! -> X SD 初始化失败！
 WIDE font2: 264px > 248px  line3 AUTO or - uses saved Wi‑Fi only. -> 第3行写 AUTO 或 - 表示仅用已保存的 Wi‑Fi。
 WIDE font1: 26px > 24px  Raw: -> 原始:
 WIDE font2: 27px > 26px  Raw: -> 原始:
+most placeholders in one template: 24 (matcher limit 40)
 
 exact=981 patterns=85 failures=0 wider_than_english=84

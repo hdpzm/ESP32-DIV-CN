@@ -69,6 +69,20 @@ int main(int argc, char** argv) {
     bool ok = d.want ? (got && !strcmp(got, d.want)) : true;
     if (!ok) { fail++; fprintf(rep, "DYNAMIC FAIL: %s -> %s (want %s)\n", d.in, got ? got : "(null)", d.want); }
   }
+  // matcher capacity: the longest real template has 24 placeholders; check the full limit is honoured
+  {
+    int maxPh = 0;
+    std::ifstream in2(tsv); std::string l2;
+    while (std::getline(in2, l2)) {
+      if (l2.empty() || l2[0] == '#') continue;
+      std::string en = unesc(l2.substr(0, l2.find('\t')));
+      int n = 0; for (size_t i = 0; i + 1 < en.size(); i++) if (en[i] == '%' && en[i + 1] != '%') n++; else if (en[i] == '%') i++;
+      if (n > maxPh) maxPh = n;
+    }
+    fprintf(rep, "most placeholders in one template: %d (matcher limit 40)\n", maxPh);
+    printf("most placeholders in one template: %d (limit 40)\n", maxPh);
+    if (maxPh > 40) { fail++; fprintf(rep, "TEMPLATE EXCEEDS kMaxCaps\n"); }
+  }
   // English mode must be a no-op
   i18n::setLang(i18n::LANG_EN, false);
   if (i18n::translate("Back") != nullptr) { fail++; fprintf(rep, "EN mode translates!\n"); }

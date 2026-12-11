@@ -64,7 +64,7 @@ static const char* parseSpec(const char* p, char* conv) {
   return q + 1;
 }
 
-static const int kMaxCaps = 24;   // hex dumps in RFID texts have up to 16 placeholders
+static const int kMaxCaps = 40;   // longest real template has 24 placeholders (RFID hex dumps); keep >50% headroom
 struct Cap { const char* p; size_t n; };
 
 // Match runtime string s against English pattern pat. Fills caps. false if no match.
