@@ -1041,3 +1041,5 @@ WiFi failed. Connect this device to Wi‑Fi once in another tool, 	WiFi 失败�
 or add SSID + password on lines 3–4 of wigle.txt.	或在 wigle.txt 第3–4行添加 SSID 和密码。
 Raw:	原始:
 Scan ch%u p%02X	扫描 信道%u p%02X
+%d suspects nearby	附近有 %d 个可疑设备
+%u  Vuln %u	%u  漏洞 %u

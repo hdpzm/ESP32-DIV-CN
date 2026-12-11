@@ -260,3 +260,10 @@ Distributed under the MIT License. See LICENSE.txt for more information.
 - Project Link: [https://github.com/cifertech/ESP32-DIV](https://github.com/cifertech/ESP32-DIV)
 
  
+
+---
+
+## 简体中文汉化版（本分支 `zh-cn-v1.7.2`）
+
+本分支在官方 v1.7.2 基础上提供 ESP32-DIV V2 的完整简体中文界面与中英文切换，所有汉化内容见 [`zh_cn/README.md`](zh_cn/README.md)。
+可直接烧录的固件：`zh_cn/release/`；编译烧录说明：[`zh_cn/docs/BUILD_FLASH.md`](zh_cn/docs/BUILD_FLASH.md)。

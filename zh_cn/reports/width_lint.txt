@@ -83,4 +83,4 @@ WIDE font2: 264px > 248px  line3 AUTO or - uses saved Wi‑Fi only. -> 第3行�
 WIDE font1: 26px > 24px  Raw: -> 原始:
 WIDE font2: 27px > 26px  Raw: -> 原始:
 
-exact=969 patterns=73 failures=0 wider_than_english=84
+exact=969 patterns=75 failures=0 wider_than_english=84

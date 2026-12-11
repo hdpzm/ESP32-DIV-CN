@@ -1,0 +1,369 @@
+ESP32-DIV.ino:33	WiFi
+ESP32-DIV.ino:34	2.4GHz
+ESP32-DIV.ino:99	Sour Apple
+ESP32-DIV.ino:148	RFID/NFC
+ESP32-DIV.ino:149	GPS
+ESP32-DIV.ino:166	Wardriver
+ESP32-DIV.ino:4278	GitHub
+KeyboardUI.cpp:35	asdfghjkl^
+KeyboardUI.cpp:36	zxcvbnm #<
+KeyboardUI.cpp:41	QWERTYUIOP
+KeyboardUI.cpp:42	ASDFGHJKL^
+KeyboardUI.cpp:43	ZXCVBNM #<
+SettingsStore.cpp:50	xMin
+SettingsStore.cpp:50	xMax
+SettingsStore.cpp:51	yMin
+SettingsStore.cpp:51	yMax
+SettingsStore.cpp:103	accentColor
+SettingsStore.cpp:104	neopixelEnabled
+SettingsStore.cpp:106	autoWifiScan
+SettingsStore.cpp:107	autoBleScan
+bluetooth.cpp:212	Galaxy Watch 4
+bluetooth.cpp:213	Galaxy Watch 5
+bluetooth.cpp:214	Galaxy Watch 6
+bluetooth.cpp:374	Airpods
+bluetooth.cpp:375	Airpods Pro
+bluetooth.cpp:376	Airpods Max
+bluetooth.cpp:377	Airpods Gen 2
+bluetooth.cpp:378	Airpods Gen 3
+bluetooth.cpp:379	Airpods Pro Gen 2
+bluetooth.cpp:380	PowerBeats
+bluetooth.cpp:381	PowerBeats Pro
+bluetooth.cpp:382	Beats Solo Pro
+bluetooth.cpp:383	Beats Buds
+bluetooth.cpp:384	Beats Flex
+bluetooth.cpp:385	BeatsX
+bluetooth.cpp:386	Beats Solo3
+bluetooth.cpp:387	Beats Studio3
+bluetooth.cpp:388	Beats StudioPro
+bluetooth.cpp:389	Beats FitPro
+bluetooth.cpp:390	Beats BudsPlus
+bluetooth.cpp:394	Google Smart Ctrl
+bluetooth.cpp:401	IND
+bluetooth.cpp:402	DIRECT HIGH
+bluetooth.cpp:403	SCAN
+bluetooth.cpp:404	NONCONN
+bluetooth.cpp:405	DIRECT LOW
+bluetooth.cpp:1293	AirTag
+bluetooth.cpp:1294	AirTag Alt
+bluetooth.cpp:1394	MAC
+bluetooth.cpp:1400	Continuity 0x07
+bluetooth.cpp:1552	[+] %s  %02X:%02X:%02X  #%lu
+bluetooth.cpp:1800	FindMy
+bluetooth.cpp:1801	NewAT
+bluetooth.cpp:1802	Apple
+bluetooth.cpp:1859	RSSI
+bluetooth.cpp:2368	FREE2MOVE
+bluetooth.cpp:2369	BTHC05
+bluetooth.cpp:2369	BT-HC05
+bluetooth.cpp:2370	BTHC06
+bluetooth.cpp:2370	BT-HC06
+bluetooth.cpp:2371	MLTBT05
+bluetooth.cpp:2371	MLT-BT05
+bluetooth.cpp:2372	BT04A
+bluetooth.cpp:2372	BT04-A
+bluetooth.cpp:2373	BTSPP
+bluetooth.cpp:2373	BT-SPP
+bluetooth.cpp:2374	CC41A
+bluetooth.cpp:2374	CC41-A
+bluetooth.cpp:2375	SPPCA
+bluetooth.cpp:2375	SPP-CA
+bluetooth.cpp:2376	LINVOR
+bluetooth.cpp:2377	HC03
+bluetooth.cpp:2377	HC-03
+bluetooth.cpp:2378	HC04
+bluetooth.cpp:2378	HC-04
+bluetooth.cpp:2379	HC05
+bluetooth.cpp:2379	HC-05
+bluetooth.cpp:2380	HC06
+bluetooth.cpp:2380	HC-06
+bluetooth.cpp:2381	HC08
+bluetooth.cpp:2381	HC-08
+bluetooth.cpp:2382	BT04
+bluetooth.cpp:2382	BT-04
+bluetooth.cpp:2383	BT05
+bluetooth.cpp:2383	BT-05
+bluetooth.cpp:2384	BT06
+bluetooth.cpp:2384	BT-06
+bluetooth.cpp:2385	BT08
+bluetooth.cpp:2385	BT-08
+bluetooth.cpp:2386	CC41
+bluetooth.cpp:2387	HM10
+bluetooth.cpp:2387	HM-10
+bluetooth.cpp:2388	HM11
+bluetooth.cpp:2388	HM-11
+bluetooth.cpp:2389	HM19
+bluetooth.cpp:2389	HM-19
+bluetooth.cpp:2390	AT09
+bluetooth.cpp:2390	AT-09
+bluetooth.cpp:2391	JDY08
+bluetooth.cpp:2391	JDY-08
+bluetooth.cpp:2392	JDY10
+bluetooth.cpp:2392	JDY-10
+bluetooth.cpp:2393	JDY16
+bluetooth.cpp:2393	JDY-16
+bluetooth.cpp:2394	JDY23
+bluetooth.cpp:2394	JDY-23
+bluetooth.cpp:2395	JDY31
+bluetooth.cpp:2395	JDY-31
+bluetooth.cpp:2544	%d dBm
+bluetooth.cpp:2680	JDY
+bluetooth.cpp:2681	JDY-*
+bluetooth.cpp:3327	BLE
+bluetooth.cpp:3767	MAC: 
+bluetooth.cpp:3770	RSSI: 
+bluetooth.cpp:3770	 dBm
+bluetooth.cpp:4005	bgBleScan
+bluetooth.cpp:4279	GHz
+bluetooth.cpp:4651	WiFi Ch1
+bluetooth.cpp:4654	WiFi Ch6
+bluetooth.cpp:4657	WiFi Ch11
+bluetooth.cpp:4662	ISM
+bluetooth.cpp:4666	Ch 
+bluetooth.cpp:4763	Ch --  --
+bluetooth.cpp:4766	 GHz
+bluetooth.cpp:5208	WIFI
+bluetooth.cpp:5209	USB
+bluetooth.cpp:5212	ZIGBEE
+bluetooth.cpp:5213	NRF24
+bluetooth.cpp:5831	Ch
+bluetooth.cpp:5831	SD
+bluetooth.cpp:5850	%u  %s GHz
+bluetooth.cpp:5855	%lu  %lu/s
+bluetooth.cpp:7397	Logitech
+bluetooth.cpp:7398	Microsoft
+bluetooth.cpp:7399	Amazon
+bluetooth.cpp:7400	nRF HID
+bluetooth.cpp:7555	%u  %lu pkts
+bluetooth.cpp:8064	Hello World!
+bluetooth.cpp:8066	ESP32-DIV
+bluetooth.cpp:8067	CiferTech
+bluetooth.cpp:8343	nRF
+bluetooth.cpp:9094	BT
+bluetooth.cpp:9149	 dBm, 
+ducky.cpp:352	REM
+ducky.cpp:448	ENTER
+ducky.cpp:448	RETURN
+ducky.cpp:449	ESC
+ducky.cpp:449	ESCAPE
+ducky.cpp:450	TAB
+ducky.cpp:451	SPACE
+ducky.cpp:452	BACKSPACE
+ducky.cpp:452	DELETE
+ducky.cpp:453	UP
+ducky.cpp:454	DOWN
+ducky.cpp:455	LEFT
+ducky.cpp:456	RIGHT
+ducky.cpp:457	HOME
+ducky.cpp:458	END
+ducky.cpp:459	PGUP
+ducky.cpp:459	PAGEUP
+ducky.cpp:460	PGDN
+ducky.cpp:460	PAGEDOWN
+ducky.cpp:470	CTRL
+ducky.cpp:470	CONTROL
+ducky.cpp:471	ALT
+ducky.cpp:472	SHIFT
+ducky.cpp:473	GUI
+ducky.cpp:473	WIN
+ducky.cpp:473	WINDOWS
+ducky.cpp:473	CMD
+ducky.cpp:497	DELAY
+ducky.cpp:498	DEFAULTDELAY
+ducky.cpp:500	STRING
+ducky.cpp:522	REPEAT
+ducky.cpp:798	%lukB
+ducky.cpp:1135	ESP32 Community
+gps.cpp:205	GLO
+gps.cpp:207	GAL
+gps.cpp:209	BDS
+gps.cpp:211	QZS
+gps.cpp:730	GL
+gps.cpp:730	GA
+gps.cpp:731	BD
+gps.cpp:731	QZ
+gps.cpp:747	ring=fix
+gps.cpp:1101	SV%02d S%02d
+gps.cpp:1105	UTC
+gps.cpp:1106	DOP
+gps.cpp:1111	FIX
+gps.cpp:1487	RSS
+gps.cpp:1490	WiGLE
+gps.cpp:1743	W ch%2d %3ddBm %s
+gps.cpp:1750	B %3ddBm %s
+gps.cpp:1882	OPEN
+gps.cpp:1884	WEP
+gps.cpp:1900	OTHER
+gps.cpp:1911	WiFi+BLE
+gps.cpp:2161	%lu
+gps.cpp:2187	CSV
+gps.cpp:2263	%ums cap %d
+gps.cpp:2425	%lu ms
+gps.cpp:2432	%d rows
+gps.cpp:2576	AUTO
+gps.cpp:2749	[ESS]
+gps.cpp:2755	[WEP][ESS]
+gps.cpp:2757	[WPA-PSK-CCMP][ESS]
+gps.cpp:2759	[WPA2-PSK-CCMP][ESS]
+gps.cpp:2761	[WPA2-PSK-CCMP][WPA-PSK-CCMP][ESS]
+gps.cpp:2763	[WPA2-EAP-CCMP][ESS]
+gps.cpp:2765	[WPA3-SAE-CCMP][ESS]
+gps.cpp:2767	[WPA2-PSK-CCMP][WPA3-SAE-CCMP][ESS]
+gps.cpp:2769	[%s][ESS]
+gps.cpp:2843	WigleWifi-1.6,appRelease=1.0,model=ESP32-DIV,release=1.0,device=wardrive,display=,board=ESP32,brand=ESP32-DIV,star=Sol,body=3,subBody=0\r\n
+gps.cpp:2845	MAC,SSID,AuthMode,FirstSeen,Channel,Frequency,RSSI,CurrentLatitude,CurrentLongitude,AltitudeMeters,AccuracyMeters,RCOIs,MfgrId,Type\r\n
+gps.cpp:2912	,%s,%d,%d,%s,%s,%s,%d,%.2f,,,WIFI\r\n
+gps.cpp:2921	Misc [LE]
+gps.cpp:2922	,%s,0,,%s,%s,%s,%d,%.2f,,,BLE\r\n
+gps.cpp:3025	----esp32divWigle7aF3
+gps.cpp:3028	--%s\r\nContent-Disposition: form-data; name="donate"\r\n\r\nfalse\r\n
+gps.cpp:3044	User-Agent: ESP32-DIV-Wardrive/1\r\n
+gps.cpp:3045	Authorization: Basic %s\r\n
+gps.cpp:3276	WIFI,
+gps.cpp:3337	BLE,
+gps.cpp:3448	epoch_ms,utc,date,lat,lon,alt_m,fix,sats,hdop,radio,ssid,bssid,ch,rssi_dbm,auth
+gps.cpp:3670	CSV %s
+ir.cpp:47	TX
+ir.cpp:162	FIT
+ir.cpp:662	%lums
+ir.cpp:1006	IR
+ir.cpp:1624	%ukHz
+ir.cpp:2046	VOL+
+ir.cpp:2047	VOL-
+ir.cpp:2048	CH+
+ir.cpp:2049	CH-
+ir.cpp:2160	POWER
+ir.cpp:2162	VOLUP
+ir.cpp:2162	VOLUMEUP
+ir.cpp:2162	VOLPLUS
+ir.cpp:2162	VUP
+ir.cpp:2162	VOLP
+ir.cpp:2163	VOLDN
+ir.cpp:2163	VOLDOWN
+ir.cpp:2163	VOLUMEDOWN
+ir.cpp:2163	VOLMINUS
+ir.cpp:2163	VDN
+ir.cpp:2163	VOLM
+ir.cpp:2164	CHUP
+ir.cpp:2164	CHANUP
+ir.cpp:2164	CHANNELUP
+ir.cpp:2164	CHPLUS
+ir.cpp:2165	CHDN
+ir.cpp:2165	CHDOWN
+ir.cpp:2165	CHANDOWN
+ir.cpp:2165	CHANNELDOWN
+ir.cpp:2165	CHMINUS
+ir.cpp:2167	DN
+ir.cpp:2170	SELECT
+ir.cpp:2171	EXIT
+ir.cpp:2177	NEC
+ir.cpp:2178	NECLIKE
+ir.cpp:2179	SONY
+ir.cpp:2179	SIRC
+ir.cpp:2180	SAMSUNG
+ir.cpp:2180	SAMSUNG32
+ir.cpp:2180	SAMSUNG36
+ir.cpp:2181	LG
+ir.cpp:2182	LG2
+ir.cpp:2183	JVC
+ir.cpp:2184	DENON
+ir.cpp:2185	PANASONIC
+ir.cpp:2185	KASEIKYO
+ir.cpp:2186	RC5
+ir.cpp:2186	RC5X
+ir.cpp:2187	RC6
+ir.cpp:2188	PIONEER
+ir.cpp:2189	DISH
+ir.cpp:2190	GICABLE
+ir.cpp:2191	EPSON
+ir.cpp:2200	AVR
+ir.cpp:2200	RECEIVER
+ir.cpp:2200	SOUNDBAR
+ir.cpp:2201	PROJECTOR
+ir.cpp:2202	XBOX
+ir.cpp:2202	PLAYSTATION
+ir.cpp:2202	GAME
+ir.cpp:2203	AIR
+ir.cpp:2204	CABLE
+ir.cpp:2204	STB
+ir.cpp:2215	UNKNOWN
+ir.cpp:2279	Xbox 360
+ir.cpp:2297	JVC VCR
+ir.cpp:2324	Panasonic
+ir.cpp:2333	Pioneer
+ir.cpp:2535	SD: 
+rfid.cpp:65	PN532 0x%06lX
+rfid.cpp:1357	RFID
+rfid.cpp:1535	MIFARE Classic
+rfid.cpp:1537	Ultralight
+rfid.cpp:1539	NTAG
+rfid.cpp:1541	DESFire
+rfid.cpp:2505	PN532
+rfid.cpp:2631	No writes
+subghz.cpp:617	%s @ %.2f MHz | RSSI %d
+subghz.cpp:874	RSSI:
+subghz.cpp:922	%.2f MHz
+subghz.cpp:3095	De Bruijn
+subghz.cpp:3100	%u us
+subghz.cpp:3169	%lu/%lu %u%%
+subghz.cpp:3174	%lu / %lu  %u%%
+subghz.cpp:3803	%lu,%s,JAM,%d,%lu,%d\n
+subghz.cpp:4059	%s MHz
+subghz.cpp:4066	%d/%d dBm
+subghz.cpp:4073	%d%% E:%lu
+utils.cpp:759	statusBar
+utils.cpp:1859	[English]
+utils.cpp:1875	English
+wifi.cpp:927	PrettyFlyForAWiFi
+wifi.cpp:929	Panic!_At_the_WiFi
+wifi.cpp:929	HideYoKidsHideYoWiFi
+wifi.cpp:930	DropItLikeItsHotspot
+wifi.cpp:930	Loading...
+wifi.cpp:930	Why_Tho?
+wifi.cpp:932	TheLANBeforeTime
+wifi.cpp:932	IPFreely
+wifi.cpp:932	NoInternetHere
+wifi.cpp:933	LookMaNoCables
+wifi.cpp:933	Router?IHardlyKnewHer
+wifi.cpp:933	ShutUpAndConnect
+wifi.cpp:934	OopsAllSSID
+wifi.cpp:934	ItsOver9000
+wifi.cpp:934	Bob's_Wifi_Burgers
+wifi.cpp:1674	 | RSSI: 
+wifi.cpp:2086	bgWifiScan
+wifi.cpp:2235	WPA2
+wifi.cpp:2236	%02d: %-15s %3d dBm Ch%2d %s
+wifi.cpp:2415	WPA
+wifi.cpp:2417	WPA/WPA2
+wifi.cpp:2418	WPA2-Ent
+wifi.cpp:2428	SSID: 
+wifi.cpp:2432	BSSID: 
+wifi.cpp:2830	FreeWiFi
+wifi.cpp:2994	millis,remote_ip,ssid,username,password\r\n
+wifi.cpp:3030	index,ssid,username,password\r\n
+wifi.cpp:3111	Location
+wifi.cpp:3112	text/plain
+wifi.cpp:3118	text/html
+wifi.cpp:3130	Microsoft NCSI
+wifi.cpp:3136	Microsoft Connect Test
+wifi.cpp:3713	SSID
+wifi.cpp:4481	BSSID: %02X:%02X:%02X:%02X:%02X:%02X
+wifi.cpp:4490	WPA-PSK
+wifi.cpp:4491	WPA2-PSK
+wifi.cpp:4492	WPA/WPA2-PSK
+wifi.cpp:5947	%02d: %-14s %3d Ch%2d %s
+wifi.cpp:6121	%d / %d recovered
+wifi.cpp:6758	WPA*
+wifi.cpp:6759	ENT
+wifi.cpp:6760	WPA3
+wifi.cpp:6761	WPA3*
+wifi.cpp:7353	%d  Ch%u  %s
+wifi.cpp:8056	TestKarma
+wifi.cpp:8056	HomeWiFi
+wifi.cpp:8168	TX/S
+wifi.cpp:8682	[*] AP -> %s
+wifi.cpp:8834	Karma
+wifi.cpp:8841	AP: %s
+wifi.cpp:10458	Wi-Fi OK
+wifi.cpp:10461	IP: 
+wifi.cpp:10489	mDNS OK

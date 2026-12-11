@@ -1,12 +1,12 @@
 {
  "dict_entries": 981,
- "patterns": 83,
- "pool_bytes": 25224,
+ "patterns": 85,
+ "pool_bytes": 25298,
  "glyphs": 896,
  "bytes_dict": 5886,
- "bytes_patterns": 332,
+ "bytes_patterns": 340,
  "bytes_glyph12": 21504,
  "bytes_glyph10": 17920,
  "bytes_glyph_index": 2688,
- "bytes_total": 73554
+ "bytes_total": 73636
 }

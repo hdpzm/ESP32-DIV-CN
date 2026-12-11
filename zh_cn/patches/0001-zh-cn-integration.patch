@@ -1,0 +1,460 @@
+diff --git a/ESP32-DIV/ESP32-DIV.ino b/ESP32-DIV/ESP32-DIV.ino
+index d3034f0..ddfc8b6 100644
+--- a/ESP32-DIV/ESP32-DIV.ino
++++ b/ESP32-DIV/ESP32-DIV.ino
+@@ -18,7 +18,7 @@
+ #include "soc/rtc_cntl_reg.h"
+ #endif
+ 
+-TFT_eSPI tft = TFT_eSPI();
++TftCn tft;  // zh-CN: localised TFT_eSPI (was: TFT_eSPI tft = TFT_eSPI();)
+ 
+ PCF8574 pcf(PCF8574_I2C_ADDR);
+ 
+@@ -4508,6 +4508,7 @@ void setup() {
+   Serial.begin(115200);
+   delay(50);
+   Serial.println("[boot] start");
++  i18n::begin();  // zh-CN: load saved UI language
+ 
+ #if !BOARD_HAS_ESP32S3
+   // Weak USB / backlight load can brownout classic ESP32 during intro.
+diff --git a/ESP32-DIV/Touchscreen.cpp b/ESP32-DIV/Touchscreen.cpp
+index 42825b3..006ea11 100644
+--- a/ESP32-DIV/Touchscreen.cpp
++++ b/ESP32-DIV/Touchscreen.cpp
+@@ -2,7 +2,8 @@
+ #include "Touchscreen.h"
+ #include <TFT_eSPI.h>
+ 
+-extern TFT_eSPI tft;
++#include "src/zh_cn/TftCn.h"  // zh-CN: localised TFT_eSPI
++extern TftCn tft;
+ 
+ #if defined(BOARD_CYD) || defined(BOARD_ESP32_DIV_V1)
+ // Dedicated VSPI bus for XPT2046 — must not share HSPI with TFT_eSPI on classic ESP32.
+diff --git a/ESP32-DIV/bleconfig.h b/ESP32-DIV/bleconfig.h
+index 5123524..931b8b7 100644
+--- a/ESP32-DIV/bleconfig.h
++++ b/ESP32-DIV/bleconfig.h
+@@ -17,7 +17,8 @@
+ #include "shared.h"
+ #include "utils.h"
+ 
+-extern TFT_eSPI tft;
++#include "src/zh_cn/TftCn.h"  // zh-CN: localised TFT_eSPI
++extern TftCn tft;
+ extern PCF8574 pcf;
+ 
+ namespace BleJammer {
+diff --git a/ESP32-DIV/bluetooth.cpp b/ESP32-DIV/bluetooth.cpp
+index f08e124..5ee7ca3 100644
+--- a/ESP32-DIV/bluetooth.cpp
++++ b/ESP32-DIV/bluetooth.cpp
+@@ -408,7 +408,7 @@ static const char* spooferAdvLabel(int type) {
+ }
+ 
+ static String spooferFitText(const char* text, int maxWidth) {
+-  String out = text;
++  String out = i18n::tr(text); // zh-CN
+   tft.setTextSize(1);
+   if (tft.textWidth(out) <= maxWidth) {
+     return out;
+@@ -4666,7 +4666,8 @@ static String scannerChannelBandLine(int ch) {
+   return "Ch " + String(ch) + "  " + scannerBandHint(ch);
+ }
+ 
+-static String scannerFitStatusText(const String& text) {
++static String scannerFitStatusText(const String& text_) {
++  const String text = i18n::tr(text_.c_str()); // zh-CN
+   const int maxWidth = tft.width() - 16;
+   tft.setTextSize(1);
+   if (tft.textWidth(text) <= maxWidth) {
+diff --git a/ESP32-DIV/config.h b/ESP32-DIV/config.h
+index 177f8e5..36fb732 100644
+--- a/ESP32-DIV/config.h
++++ b/ESP32-DIV/config.h
+@@ -42,7 +42,8 @@
+ using namespace std;
+ 
+ /* ───────────── Common externs ───────────── */
+-extern TFT_eSPI tft;
++#include "src/zh_cn/TftCn.h"  // zh-CN: localised TFT_eSPI
++extern TftCn tft;
+ extern PCF8574 pcf;
+ 
+ /* ───────────── BLE namespaces ───────────── */
+diff --git a/ESP32-DIV/ducky.cpp b/ESP32-DIV/ducky.cpp
+index a3f0c76..5e3a02f 100644
+--- a/ESP32-DIV/ducky.cpp
++++ b/ESP32-DIV/ducky.cpp
+@@ -15,7 +15,8 @@ extern PCF8574 pcf;
+ 
+ extern bool feature_exit_requested;
+ 
+-extern TFT_eSPI tft;
++#include "src/zh_cn/TftCn.h"  // zh-CN: localised TFT_eSPI
++extern TftCn tft;
+ 
+ #ifdef TFT_BLACK
+ #undef TFT_BLACK
+@@ -163,7 +164,8 @@ static void clampSel() {
+   int last = (int)items.size() - 1; if (last < 0) last = 0;
+   if (sel > last) sel = last; if (sel < 0) sel = 0;
+ }
+-static String fitText(const String& s, int pixWidth, int font = 2) {
++static String fitText(const String& s_, int pixWidth, int font = 2) {
++  const String s = i18n::tr(s_.c_str()); // zh-CN
+   String out = s;
+   while (tft.textWidth(out, font) > pixWidth && out.length() > 1) {
+     out.remove(out.length() - 1);
+diff --git a/ESP32-DIV/gps.cpp b/ESP32-DIV/gps.cpp
+index e930ed3..4373b74 100644
+--- a/ESP32-DIV/gps.cpp
++++ b/ESP32-DIV/gps.cpp
+@@ -1327,7 +1327,7 @@ static constexpr int kWardUiRadius = 3;
+ static constexpr int kWardInnerPad = 5;
+ 
+ static String wardFitTextWidth(const char* text, int maxW) {
+-  String t = text ? text : "";
++  String t = i18n::tr(text ? text : ""); // zh-CN
+   if (maxW <= 0) {
+     return t;
+   }
+@@ -1541,7 +1541,7 @@ static WardNavEvt wardPollNavButtons(WardPage page) {
+ 
+ static void wardPrintWrappedPageBg(int x, int y, int maxWidth, const char* text, int lineStepPx,
+                                    uint16_t fg, uint16_t bg, int firstLine, int maxLines) {
+-  String message = text ? text : "";
++  String message = i18n::tr(text ? text : ""); // zh-CN
+   int lineNo = 0;
+   int drawn = 0;
+   while (message.length() > 0 && drawn < maxLines) {
+diff --git a/ESP32-DIV/ir.cpp b/ESP32-DIV/ir.cpp
+index e30be92..cda9691 100644
+--- a/ESP32-DIV/ir.cpp
++++ b/ESP32-DIV/ir.cpp
+@@ -315,7 +315,8 @@ static void irEnsurePlotLayout() {
+   s_irPlot.valid = s_irPlot.plotWidth >= 32 && s_irPlot.plotHeight >= 10;
+ }
+ 
+-static String irFitStatusText(const String& text) {
++static String irFitStatusText(const String& text_) {
++  const String text = i18n::tr(text_.c_str()); // zh-CN
+   const int maxWidth = tft.width() - 16;
+   tft.setTextSize(1);
+   if (tft.textWidth(text) <= maxWidth) {
+@@ -2131,7 +2132,8 @@ static String shortStatusLine(const String& s, int maxLen = 32) {
+   return s.substring(0, maxLen);
+ }
+ 
+-static String truncateWithEllipsis(const String& s, int maxPx) {
++static String truncateWithEllipsis(const String& s_, int maxPx) {
++  const String s = i18n::tr(s_.c_str()); // zh-CN
+   if (maxPx <= 0 || s.length() == 0) return s;
+   if ((int)tft.textWidth(s, 1) <= maxPx) return s;
+   const int ellW = tft.textWidth("...", 1);
+diff --git a/ESP32-DIV/partitions.csv b/ESP32-DIV/partitions.csv
+new file mode 100644
+index 0000000..20949de
+--- /dev/null
++++ b/ESP32-DIV/partitions.csv
+@@ -0,0 +1,7 @@
++# Name,   Type, SubType, Offset,   Size,     Flags
++nvs,      data, nvs,     0x9000,   0x5000,
++otadata,  data, ota,     0xe000,   0x2000,
++app0,     app,  ota_0,   0x10000,  0x1e0000,
++app1,     app,  ota_1,   0x1f0000, 0x1e0000,
++spiffs,   data, spiffs,  0x3d0000, 0x20000,
++coredump, data, coredump,0x3f0000, 0x10000,
+diff --git a/ESP32-DIV/rfid.cpp b/ESP32-DIV/rfid.cpp
+index 9dbe697..5ec7b52 100644
+--- a/ESP32-DIV/rfid.cpp
++++ b/ESP32-DIV/rfid.cpp
+@@ -318,7 +318,7 @@ static String rfidFitInfoTitle(const char* title) {
+   if (!title || !title[0]) {
+     return String();
+   }
+-  String t = title;
++  String t = i18n::tr(title); // zh-CN
+   const int maxW = TFT_WIDTH - RF_PAD_X * 2;
+   const bool needsEllipsis = tft.textWidth(t) > maxW;
+   while (t.length() > 0 && tft.textWidth(needsEllipsis ? t + "..." : t) > maxW) {
+@@ -496,7 +496,7 @@ static void rfidRunToolbar(const char* title) {
+   if (title && title[0]) {
+     const int titleX = 35;
+     const int maxTitleW = TFT_WIDTH - titleX - 8;
+-    String t = title;
++    String t = i18n::tr(title); // zh-CN
+     const bool needsEllipsis = tft.textWidth(t) > maxTitleW;
+     while (t.length() > 0 && tft.textWidth(needsEllipsis ? t + "..." : t) > maxTitleW) {
+       t.remove(t.length() - 1);
+@@ -519,7 +519,7 @@ static void rfidUpdateToolbarTitle(const char* title) {
+ 
+ static void rfidPrintWrappedStepBg(int x, int y, int maxWidth, const char* text, int lineStepPx,
+                                    uint16_t fg, uint16_t bg, int bottomY = TFT_HEIGHT) {
+-  String message = text ? text : "";
++  String message = i18n::tr(text ? text : ""); // zh-CN
+   int cursorY = y;
+   bool clipped = false;
+ 
+@@ -576,7 +576,7 @@ static void rfidPrintWrappedStep(int x, int y, int maxWidth, const char* text, i
+ }
+ 
+ static int rfidCountWrappedLines(int maxWidth, const char* text) {
+-  String message = text ? text : "";
++  String message = i18n::tr(text ? text : ""); // zh-CN
+   int total = 0;
+   while (message.length() > 0) {
+     int nl = message.indexOf('\n');
+@@ -609,7 +609,7 @@ static int rfidCountWrappedLines(int maxWidth, const char* text) {
+ 
+ static void rfidPrintWrappedPageBg(int x, int y, int maxWidth, const char* text, int lineStepPx,
+                                    uint16_t fg, uint16_t bg, int firstLine, int maxLines) {
+-  String message = text ? text : "";
++  String message = i18n::tr(text ? text : ""); // zh-CN
+   int lineNo = 0;
+   int drawn = 0;
+   while (message.length() > 0 && drawn < maxLines) {
+@@ -650,7 +650,8 @@ static void rfidPrintWrappedPageBg(int x, int y, int maxWidth, const char* text,
+   }
+ }
+ 
+-static String rfidFitStatusText(const String& text) {
++static String rfidFitStatusText(const String& text_) {
++  const String text = i18n::tr(text_.c_str()); // zh-CN
+   const int maxWidth = TFT_WIDTH - 16;
+   tft.setTextSize(1);
+   if (tft.textWidth(text) <= maxWidth) {
+@@ -669,7 +670,8 @@ static String rfidFitStatusText(const String& text) {
+ static constexpr int kRfidLogTextX = 10;
+ static constexpr int kRfidLogTextW = TFT_WIDTH - kRfidLogTextX * 2;
+ 
+-static String rfidFitLogText(const String& text) {
++static String rfidFitLogText(const String& text_) {
++  const String text = i18n::tr(text_.c_str()); // zh-CN
+   tft.setTextSize(1);
+   if (tft.textWidth(text) <= kRfidLogTextW) {
+     return text;
+@@ -761,7 +763,7 @@ static void rfidAppendLogLine(const String& line, uint16_t color) {
+ 
+ static void rfidPrint(const String& text, uint16_t color, bool extraSpace) {
+   tft.setTextSize(1);
+-  String remaining = text;
++  String remaining = i18n::tr(text.c_str()); // zh-CN
+   while (remaining.length() > 0) {
+     const int nl = remaining.indexOf('\n');
+     if (nl >= 0) {
+diff --git a/ESP32-DIV/subconfig.h b/ESP32-DIV/subconfig.h
+index 951696c..1436f19 100644
+--- a/ESP32-DIV/subconfig.h
++++ b/ESP32-DIV/subconfig.h
+@@ -15,7 +15,8 @@
+ #include "shared.h"
+ #include "utils.h"
+ 
+-extern TFT_eSPI tft;
++#include "src/zh_cn/TftCn.h"  // zh-CN: localised TFT_eSPI
++extern TftCn tft;
+ extern PCF8574 pcf;
+ 
+ namespace replayat {
+diff --git a/ESP32-DIV/utils.cpp b/ESP32-DIV/utils.cpp
+index 356f5f9..65d8105 100644
+--- a/ESP32-DIV/utils.cpp
++++ b/ESP32-DIV/utils.cpp
+@@ -107,7 +107,7 @@ static void drawNotificationInternal(const char* title, const char* message, boo
+ 
+     tft.setTextFont(1);
+     tft.setTextSize(1);
+-    String msgProbe = message ? String(message) : String("");
++    String msgProbe = i18n::tr(message ? message : ""); // zh-CN
+     msgProbe.trim();
+     int lineCount = countWrappedNotifLines(msgProbe, innerTextW);
+     if (lineCount < 2) {
+@@ -159,7 +159,7 @@ static void drawNotificationInternal(const char* title, const char* message, boo
+ 
+     {
+       const int maxY = messageBoxY + messageBoxDrawH - lineH;
+-      String msg = message ? String(message) : String("");
++      String msg = i18n::tr(message ? message : ""); // zh-CN
+       msg.trim();
+       int cursorX = messageBoxX + 3;
+       int cursorY = messageBoxY + 4;
+@@ -273,7 +273,7 @@ NotificationAction notificationHandleTouch(int x, int y) {
+ }
+ 
+ void printWrappedText(int x, int y, int maxWidth, const char* text) {
+-    String message = text;
++    String message = i18n::tr(text); // zh-CN
+     int cursorX = x, cursorY = y;
+ 
+     while (message.length() > 0) {
+@@ -1603,7 +1603,7 @@ static int  sel = 0;
+ static bool dirtySettings = false;
+ static bool uiDirty = false;
+ 
+-static const char* items[] = {"Brightness", "Theme", "Accent", "NeoPixel", "Auto Scan"};
++static const char* items[] = {"Brightness", "Theme", "Accent", "NeoPixel", "Auto Scan", "Language"};  // zh-CN: +Language
+ static const int N = sizeof(items)/sizeof(items[0]);
+ 
+ static uint8_t  last_brightness;
+@@ -1611,6 +1611,7 @@ static Theme    last_theme;
+ static uint8_t  last_accent;
+ static bool     last_neopixel;
+ static bool     last_autoScan;
++static i18n::Lang last_lang;  // zh-CN
+ static int      last_sel;
+ 
+ static bool dragging = false;
+@@ -1849,6 +1850,42 @@ static void drawSwitchRow(bool on, bool selected, int row) {
+ static void drawNeoPixel(bool on, bool selected) { drawSwitchRow(on, selected, 3); }
+ static void drawAutoScan(bool on, bool selected) { drawSwitchRow(on, selected, 4); }
+ 
++// ---- zh-CN: language row (English / 中文) ----------------------------------
++static Rect rLangEn() {
++  Rect r = rowRect(5);
++  int right = r.x + r.w - 6;
++  tft.setTextFont(2);
++  int wZ = (int)tft.textWidth("[中文]");
++  int wE = (int)tft.textWidth("[English]");
++  return makeRect(right - wZ - 6 - wE, r.y + 8, wE, r.h - 16);
++}
++static Rect rLangZh() {
++  Rect r = rowRect(5);
++  int right = r.x + r.w - 6;
++  tft.setTextFont(2);
++  int wZ = (int)tft.textWidth("[中文]");
++  return makeRect(right - wZ, r.y + 8, wZ, r.h - 16);
++}
++static void drawLangWidget(i18n::Lang l, bool) {
++  tft.startWrite();
++  wipeSwitchWidgetArea(5);
++  Rect r = rowRect(5);
++  int ty = r.y + (r.h / 2 - 6);
++  setLabelFont();
++  const char* enLabel = (l == i18n::LANG_EN) ? "[English]" : "English";
++  const char* zhLabel = (l == i18n::LANG_ZH) ? "[中文]" : "中文";
++  Rect e = rLangEn(), z = rLangZh();
++  int wE = (int)tft.textWidth(enLabel), wZ = (int)tft.textWidth(zhLabel);
++  tft.setTextColor(textStrong, UI_BG);
++  tft.setCursor(e.x + e.w - wE, ty); tft.print(enLabel);
++  tft.setCursor(z.x + z.w - wZ, ty); tft.print(zhLabel);
++  tft.endWrite();
++}
++static void drawLanguage(i18n::Lang l, bool selected) {
++  drawCardStatic(5, selected);
++  drawLangWidget(l, selected);
++}
++
+ static Rect backRect(){
+   int h = tft.height();
+   int bwTotal = SCREEN_W - PAD_X*2;
+@@ -1914,6 +1951,7 @@ static void drawAll() {
+   drawNeoPixel(s.neopixelEnabled, sel==3);
+   bool autoScan = (s.autoWifiScan || s.autoBleScan);
+   drawAutoScan(autoScan, sel==4);
++  drawLanguage(i18n::lang(), sel==5);  // zh-CN
+ 
+   drawFooter(false, false);
+ 
+@@ -1923,12 +1961,18 @@ static void drawAll() {
+   last_accent     = s.accentColor;
+   last_neopixel   = s.neopixelEnabled;
+   last_autoScan     = autoScan;
++  last_lang         = i18n::lang();  // zh-CN
+   uiDirty = false;
+ }
+ 
+ static void redrawIfChanged() {
+   auto& s = settings();
+ 
++  if (i18n::lang() != last_lang) {  // zh-CN: language switched -> repaint everything
++    drawAll();
++    return;
++  }
++
+   if (s.theme != last_theme || s.accentColor != last_accent) {
+     applyThemeToPalette(s.theme);
+     buildPalette();
+@@ -1943,6 +1987,7 @@ static void redrawIfChanged() {
+     drawCardStatic(3, sel==3);  drawSwitchWidgetRow(s.neopixelEnabled, sel==3, 3);
+     bool autoScan = (s.autoWifiScan || s.autoBleScan);
+     drawCardStatic(4, sel==4);  drawSwitchWidgetRow(autoScan, sel==4, 4);
++    drawCardStatic(5, sel==5);  drawLangWidget(i18n::lang(), sel==5);  // zh-CN
+     last_sel = sel;
+   } else {
+     if (s.brightness != last_brightness) {
+@@ -2022,6 +2067,14 @@ static bool applyAutoScan(bool en){
+   return true;
+ }
+ 
++static bool applyLanguage(i18n::Lang l) {  // zh-CN
++  if (i18n::lang() == l) return false;
++  i18n::setLang(l);            // persisted in NVS, independent of the SD card
++  uiDirty = true;
++  lastChangeMs = millis();
++  return true;
++}
++
+ static void handleTouch() {
+   int tx, ty;
+   static uint32_t lastToggleMs = 0;
+@@ -2125,6 +2178,13 @@ static void handleTouch() {
+         lastToggleMs = now;
+       }
+     }
++  } else if (sel == 5) {  // zh-CN: language
++    Rect e = rLangEn(), z = rLangZh();
++    uint32_t now = millis();
++    if (now - lastToggleMs > 300) {
++      if (tx >= e.x && tx <= e.x+e.w && ty >= e.y && ty <= e.y+e.h) { if (applyLanguage(i18n::LANG_EN)) lastToggleMs = now; }
++      else if (tx >= z.x && tx <= z.x+z.w && ty >= z.y && ty <= z.y+z.h) { if (applyLanguage(i18n::LANG_ZH)) lastToggleMs = now; }
++    }
+   } else if (sel == 4) {
+     Rect tr = rSwitchTrack(4);
+     if (tx >= tr.x && tx <= tr.x+tr.w && ty >= tr.y-10 && ty <= tr.y+tr.h+10) {
+@@ -2190,6 +2250,7 @@ void loop(){
+     else if (sel==2)                   { applyAccent((s.accentColor + ACCENT_PRESET_COUNT - 1) % ACCENT_PRESET_COUNT); }
+     else if (sel==3)                   { applyNeoPixel(false); }
+     else if (sel==4)                   { applyAutoScan(false); }
++    else if (sel==5)                   { applyLanguage(i18n::LANG_EN); }
+     changedByButtons=true;
+     lastActionMs = now;
+   }
+@@ -2200,6 +2261,7 @@ void loop(){
+     else if (sel==2)                   { applyAccent((s.accentColor + 1) % ACCENT_PRESET_COUNT); }
+     else if (sel==3)                   { applyNeoPixel(true); }
+     else if (sel==4)                   { applyAutoScan(true); }
++    else if (sel==5)                   { applyLanguage(i18n::LANG_ZH); }
+     changedByButtons=true;
+     lastActionMs = now;
+   }
+diff --git a/ESP32-DIV/utils.h b/ESP32-DIV/utils.h
+index e9b3551..2d1ab79 100644
+--- a/ESP32-DIV/utils.h
++++ b/ESP32-DIV/utils.h
+@@ -15,7 +15,8 @@
+ #endif
+ #define TFT_GREEN GREEN
+ 
+-extern TFT_eSPI tft;
++#include "src/zh_cn/TftCn.h"  // zh-CN: localised TFT_eSPI
++extern TftCn tft;
+ 
+ // Obfuscated-string helpers (XOR decode, then print).
+ void tftPrintObf(const uint8_t* data, size_t len, uint8_t key = k0());
+diff --git a/ESP32-DIV/wificonfig.h b/ESP32-DIV/wificonfig.h
+index 717d49a..dc209f3 100644
+--- a/ESP32-DIV/wificonfig.h
++++ b/ESP32-DIV/wificonfig.h
+@@ -29,7 +29,8 @@
+ #include "shared.h"
+ #include "utils.h"
+ 
+-extern TFT_eSPI tft;
++#include "src/zh_cn/TftCn.h"  // zh-CN: localised TFT_eSPI
++extern TftCn tft;
+ extern PCF8574 pcf;
+ 
+ using namespace std;
