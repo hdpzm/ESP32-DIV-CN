@@ -1,0 +1,2 @@
+d3d437780932229c6a5259cc5e58bd9662abbe8a6581dfe00f20def4bd72ddfa  ESP32-DIV-v2-zh-CN-v1.7.2-merged.bin
+6e40dc85703c0c9fb54c792680b860ef4a5f78ee94f0aef859642bafa90cd13e  ESP32-DIV-v2-zh-CN-v1.7.2.bin
