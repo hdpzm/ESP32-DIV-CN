@@ -1,0 +1,21 @@
+diff --git a/ESP32-DIV/ESP32-DIV.ino b/ESP32-DIV/ESP32-DIV.ino
+index ddfc8b6..96a85df 100644
+--- a/ESP32-DIV/ESP32-DIV.ino
++++ b/ESP32-DIV/ESP32-DIV.ino
+@@ -822,7 +822,7 @@ static void runBleDuckyFeature() {
+ #endif
+ }
+ 
+-float currentBatteryVoltage = readBatteryVoltage();
++float currentBatteryVoltage = 0.0f;  // OPTIONAL hardening: no FPU/ADC use before the scheduler runs (set in setup())
+ unsigned long last_interaction_time = 0;
+ 
+ int last_menu_index = -1;
+@@ -4509,6 +4509,7 @@ void setup() {
+   delay(50);
+   Serial.println("[boot] start");
+   i18n::begin();  // zh-CN: load saved UI language
++  currentBatteryVoltage = readBatteryVoltage();  // OPTIONAL hardening: was a static initializer
+ 
+ #if !BOARD_HAS_ESP32S3
+   // Weak USB / backlight load can brownout classic ESP32 during intro.

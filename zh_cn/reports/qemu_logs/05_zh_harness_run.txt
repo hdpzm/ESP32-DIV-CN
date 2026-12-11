@@ -1,0 +1,17 @@
+# harness run (CPENABLE preset + LEDC bypass), zh firmware (this repo, f35f934 sources), 16 MB image
+entry 0x403c98d4
+E (674) esp_core_dump_flash: Incorrect size of core dump image: -65536
+[boot] start
+==================================
+ESP32-DIV
+Developed by: CiferTech
+Version:      v1.7.2
+Contact:      cifertech@gmail.com
+GitHub:       github.com/cifertech
+Website:      CiferTech.net
+==================================
+SD Card detected
+[PCF8574] not found (scanned 0x20-0x27)
+PCF8574 buttons unavailable
+[ble] init begin, free heap=220448
+
