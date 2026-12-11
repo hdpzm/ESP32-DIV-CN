@@ -18,7 +18,7 @@
 #include "soc/rtc_cntl_reg.h"
 #endif
 
-TFT_eSPI tft = TFT_eSPI();
+TftCn tft;  // zh-CN: localised TFT_eSPI (was: TFT_eSPI tft = TFT_eSPI();)
 
 PCF8574 pcf(PCF8574_I2C_ADDR);
 
@@ -4508,6 +4508,7 @@ void setup() {
   Serial.begin(115200);
   delay(50);
   Serial.println("[boot] start");
+  i18n::begin();  // zh-CN: load saved UI language
 
 #if !BOARD_HAS_ESP32S3
   // Weak USB / backlight load can brownout classic ESP32 during intro.

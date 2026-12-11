@@ -15,7 +15,8 @@
 #include "shared.h"
 #include "utils.h"
 
-extern TFT_eSPI tft;
+#include "src/zh_cn/TftCn.h"  // zh-CN: localised TFT_eSPI
+extern TftCn tft;
 extern PCF8574 pcf;
 
 namespace replayat {

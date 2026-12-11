@@ -107,7 +107,7 @@ static void drawNotificationInternal(const char* title, const char* message, boo
 
     tft.setTextFont(1);
     tft.setTextSize(1);
-    String msgProbe = message ? String(message) : String("");
+    String msgProbe = i18n::tr(message ? message : ""); // zh-CN
     msgProbe.trim();
     int lineCount = countWrappedNotifLines(msgProbe, innerTextW);
     if (lineCount < 2) {
@@ -159,7 +159,7 @@ static void drawNotificationInternal(const char* title, const char* message, boo
 
     {
       const int maxY = messageBoxY + messageBoxDrawH - lineH;
-      String msg = message ? String(message) : String("");
+      String msg = i18n::tr(message ? message : ""); // zh-CN
       msg.trim();
       int cursorX = messageBoxX + 3;
       int cursorY = messageBoxY + 4;
@@ -273,7 +273,7 @@ NotificationAction notificationHandleTouch(int x, int y) {
 }
 
 void printWrappedText(int x, int y, int maxWidth, const char* text) {
-    String message = text;
+    String message = i18n::tr(text); // zh-CN
     int cursorX = x, cursorY = y;
 
     while (message.length() > 0) {
@@ -1603,7 +1603,7 @@ static int  sel = 0;
 static bool dirtySettings = false;
 static bool uiDirty = false;
 
-static const char* items[] = {"Brightness", "Theme", "Accent", "NeoPixel", "Auto Scan"};
+static const char* items[] = {"Brightness", "Theme", "Accent", "NeoPixel", "Auto Scan", "Language"};  // zh-CN: +Language
 static const int N = sizeof(items)/sizeof(items[0]);
 
 static uint8_t  last_brightness;
@@ -1611,6 +1611,7 @@ static Theme    last_theme;
 static uint8_t  last_accent;
 static bool     last_neopixel;
 static bool     last_autoScan;
+static i18n::Lang last_lang;  // zh-CN
 static int      last_sel;
 
 static bool dragging = false;
@@ -1849,6 +1850,42 @@ static void drawSwitchRow(bool on, bool selected, int row) {
 static void drawNeoPixel(bool on, bool selected) { drawSwitchRow(on, selected, 3); }
 static void drawAutoScan(bool on, bool selected) { drawSwitchRow(on, selected, 4); }
 
+// ---- zh-CN: language row (English / 中文) ----------------------------------
+static Rect rLangEn() {
+  Rect r = rowRect(5);
+  int right = r.x + r.w - 6;
+  tft.setTextFont(2);
+  int wZ = (int)tft.textWidth("[中文]");
+  int wE = (int)tft.textWidth("[English]");
+  return makeRect(right - wZ - 6 - wE, r.y + 8, wE, r.h - 16);
+}
+static Rect rLangZh() {
+  Rect r = rowRect(5);
+  int right = r.x + r.w - 6;
+  tft.setTextFont(2);
+  int wZ = (int)tft.textWidth("[中文]");
+  return makeRect(right - wZ, r.y + 8, wZ, r.h - 16);
+}
+static void drawLangWidget(i18n::Lang l, bool) {
+  tft.startWrite();
+  wipeSwitchWidgetArea(5);
+  Rect r = rowRect(5);
+  int ty = r.y + (r.h / 2 - 6);
+  setLabelFont();
+  const char* enLabel = (l == i18n::LANG_EN) ? "[English]" : "English";
+  const char* zhLabel = (l == i18n::LANG_ZH) ? "[中文]" : "中文";
+  Rect e = rLangEn(), z = rLangZh();
+  int wE = (int)tft.textWidth(enLabel), wZ = (int)tft.textWidth(zhLabel);
+  tft.setTextColor(textStrong, UI_BG);
+  tft.setCursor(e.x + e.w - wE, ty); tft.print(enLabel);
+  tft.setCursor(z.x + z.w - wZ, ty); tft.print(zhLabel);
+  tft.endWrite();
+}
+static void drawLanguage(i18n::Lang l, bool selected) {
+  drawCardStatic(5, selected);
+  drawLangWidget(l, selected);
+}
+
 static Rect backRect(){
   int h = tft.height();
   int bwTotal = SCREEN_W - PAD_X*2;
@@ -1914,6 +1951,7 @@ static void drawAll() {
   drawNeoPixel(s.neopixelEnabled, sel==3);
   bool autoScan = (s.autoWifiScan || s.autoBleScan);
   drawAutoScan(autoScan, sel==4);
+  drawLanguage(i18n::lang(), sel==5);  // zh-CN
 
   drawFooter(false, false);
 
@@ -1923,11 +1961,17 @@ static void drawAll() {
   last_accent     = s.accentColor;
   last_neopixel   = s.neopixelEnabled;
   last_autoScan     = autoScan;
+  last_lang         = i18n::lang();  // zh-CN
   uiDirty = false;
 }
 
 static void redrawIfChanged() {
   auto& s = settings();
+
+  if (i18n::lang() != last_lang) {  // zh-CN: language switched -> repaint everything
+    drawAll();
+    return;
+  }
 
   if (s.theme != last_theme || s.accentColor != last_accent) {
     applyThemeToPalette(s.theme);
@@ -1943,6 +1987,7 @@ static void redrawIfChanged() {
     drawCardStatic(3, sel==3);  drawSwitchWidgetRow(s.neopixelEnabled, sel==3, 3);
     bool autoScan = (s.autoWifiScan || s.autoBleScan);
     drawCardStatic(4, sel==4);  drawSwitchWidgetRow(autoScan, sel==4, 4);
+    drawCardStatic(5, sel==5);  drawLangWidget(i18n::lang(), sel==5);  // zh-CN
     last_sel = sel;
   } else {
     if (s.brightness != last_brightness) {
@@ -2017,6 +2062,14 @@ static bool applyAutoScan(bool en){
   s.autoWifiScan = en;
   s.autoBleScan  = en;
   dirtySettings = true;
+  uiDirty = true;
+  lastChangeMs = millis();
+  return true;
+}
+
+static bool applyLanguage(i18n::Lang l) {  // zh-CN
+  if (i18n::lang() == l) return false;
+  i18n::setLang(l);            // persisted in NVS, independent of the SD card
   uiDirty = true;
   lastChangeMs = millis();
   return true;
@@ -2125,6 +2178,13 @@ static void handleTouch() {
         lastToggleMs = now;
       }
     }
+  } else if (sel == 5) {  // zh-CN: language
+    Rect e = rLangEn(), z = rLangZh();
+    uint32_t now = millis();
+    if (now - lastToggleMs > 300) {
+      if (tx >= e.x && tx <= e.x+e.w && ty >= e.y && ty <= e.y+e.h) { if (applyLanguage(i18n::LANG_EN)) lastToggleMs = now; }
+      else if (tx >= z.x && tx <= z.x+z.w && ty >= z.y && ty <= z.y+z.h) { if (applyLanguage(i18n::LANG_ZH)) lastToggleMs = now; }
+    }
   } else if (sel == 4) {
     Rect tr = rSwitchTrack(4);
     if (tx >= tr.x && tx <= tr.x+tr.w && ty >= tr.y-10 && ty <= tr.y+tr.h+10) {
@@ -2190,6 +2250,7 @@ void loop(){
     else if (sel==2)                   { applyAccent((s.accentColor + ACCENT_PRESET_COUNT - 1) % ACCENT_PRESET_COUNT); }
     else if (sel==3)                   { applyNeoPixel(false); }
     else if (sel==4)                   { applyAutoScan(false); }
+    else if (sel==5)                   { applyLanguage(i18n::LANG_EN); }
     changedByButtons=true;
     lastActionMs = now;
   }
@@ -2200,6 +2261,7 @@ void loop(){
     else if (sel==2)                   { applyAccent((s.accentColor + 1) % ACCENT_PRESET_COUNT); }
     else if (sel==3)                   { applyNeoPixel(true); }
     else if (sel==4)                   { applyAutoScan(true); }
+    else if (sel==5)                   { applyLanguage(i18n::LANG_ZH); }
     changedByButtons=true;
     lastActionMs = now;
   }

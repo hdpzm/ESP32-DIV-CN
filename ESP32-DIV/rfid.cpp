@@ -318,7 +318,7 @@ static String rfidFitInfoTitle(const char* title) {
   if (!title || !title[0]) {
     return String();
   }
-  String t = title;
+  String t = i18n::tr(title); // zh-CN
   const int maxW = TFT_WIDTH - RF_PAD_X * 2;
   const bool needsEllipsis = tft.textWidth(t) > maxW;
   while (t.length() > 0 && tft.textWidth(needsEllipsis ? t + "..." : t) > maxW) {
@@ -496,7 +496,7 @@ static void rfidRunToolbar(const char* title) {
   if (title && title[0]) {
     const int titleX = 35;
     const int maxTitleW = TFT_WIDTH - titleX - 8;
-    String t = title;
+    String t = i18n::tr(title); // zh-CN
     const bool needsEllipsis = tft.textWidth(t) > maxTitleW;
     while (t.length() > 0 && tft.textWidth(needsEllipsis ? t + "..." : t) > maxTitleW) {
       t.remove(t.length() - 1);
@@ -519,7 +519,7 @@ static void rfidUpdateToolbarTitle(const char* title) {
 
 static void rfidPrintWrappedStepBg(int x, int y, int maxWidth, const char* text, int lineStepPx,
                                    uint16_t fg, uint16_t bg, int bottomY = TFT_HEIGHT) {
-  String message = text ? text : "";
+  String message = i18n::tr(text ? text : ""); // zh-CN
   int cursorY = y;
   bool clipped = false;
 
@@ -576,7 +576,7 @@ static void rfidPrintWrappedStep(int x, int y, int maxWidth, const char* text, i
 }
 
 static int rfidCountWrappedLines(int maxWidth, const char* text) {
-  String message = text ? text : "";
+  String message = i18n::tr(text ? text : ""); // zh-CN
   int total = 0;
   while (message.length() > 0) {
     int nl = message.indexOf('\n');
@@ -609,7 +609,7 @@ static int rfidCountWrappedLines(int maxWidth, const char* text) {
 
 static void rfidPrintWrappedPageBg(int x, int y, int maxWidth, const char* text, int lineStepPx,
                                    uint16_t fg, uint16_t bg, int firstLine, int maxLines) {
-  String message = text ? text : "";
+  String message = i18n::tr(text ? text : ""); // zh-CN
   int lineNo = 0;
   int drawn = 0;
   while (message.length() > 0 && drawn < maxLines) {
@@ -650,7 +650,8 @@ static void rfidPrintWrappedPageBg(int x, int y, int maxWidth, const char* text,
   }
 }
 
-static String rfidFitStatusText(const String& text) {
+static String rfidFitStatusText(const String& text_) {
+  const String text = i18n::tr(text_.c_str()); // zh-CN
   const int maxWidth = TFT_WIDTH - 16;
   tft.setTextSize(1);
   if (tft.textWidth(text) <= maxWidth) {
@@ -669,7 +670,8 @@ static String rfidFitStatusText(const String& text) {
 static constexpr int kRfidLogTextX = 10;
 static constexpr int kRfidLogTextW = TFT_WIDTH - kRfidLogTextX * 2;
 
-static String rfidFitLogText(const String& text) {
+static String rfidFitLogText(const String& text_) {
+  const String text = i18n::tr(text_.c_str()); // zh-CN
   tft.setTextSize(1);
   if (tft.textWidth(text) <= kRfidLogTextW) {
     return text;
@@ -761,7 +763,7 @@ static void rfidAppendLogLine(const String& line, uint16_t color) {
 
 static void rfidPrint(const String& text, uint16_t color, bool extraSpace) {
   tft.setTextSize(1);
-  String remaining = text;
+  String remaining = i18n::tr(text.c_str()); // zh-CN
   while (remaining.length() > 0) {
     const int nl = remaining.indexOf('\n');
     if (nl >= 0) {

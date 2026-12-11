@@ -1,0 +1,1362 @@
+WiFi	ESP32-DIV.ino:33	3
+2.4GHz	ESP32-DIV.ino:34	1
+More	ESP32-DIV.ino:35	1
+Settings	ESP32-DIV.ino:36	3
+Bluetooth	ESP32-DIV.ino:37	3
+SubGHz	ESP32-DIV.ino:38	1
+Tools	ESP32-DIV.ino:39	1
+About	ESP32-DIV.ino:40	1
+Packet Monitor	ESP32-DIV.ino:57	2
+Beacon Spammer	ESP32-DIV.ino:58	2
+WiFi Deauther	ESP32-DIV.ino:59	2
+Probe Request Flood	ESP32-DIV.ino:60	2
+Deauth Detector	ESP32-DIV.ino:61	2
+WiFi Scanner	ESP32-DIV.ino:62	2
+Captive Portal	ESP32-DIV.ino:63	2
+Hidden SSID Revealer	ESP32-DIV.ino:64	2
+WPS Scanner	ESP32-DIV.ino:65	2
+ARP Scanner	ESP32-DIV.ino:66	2
+Karma Attack	ESP32-DIV.ino:67	2
+Back to Main Menu	ESP32-DIV.ino:68	9
+BLE Jammer	ESP32-DIV.ino:97	1
+BLE Spoofer	ESP32-DIV.ino:98	1
+Sour Apple	ESP32-DIV.ino:99	1
+AirTag Spoofer	ESP32-DIV.ino:100	1
+AirTag Sniffer	ESP32-DIV.ino:101	1
+Sniffer	ESP32-DIV.ino:102	1
+BLE Scanner	ESP32-DIV.ino:103	1
+BLE Rubber Ducky	ESP32-DIV.ino:104	2
+Skimmer Detect	ESP32-DIV.ino:107	1
+Scanner	ESP32-DIV.ino:114	1
+Proto Kill	ESP32-DIV.ino:115	1
+ESB Sniffer	ESP32-DIV.ino:116	1
+ESB Replay	ESP32-DIV.ino:117	1
+MouseJack Scan	ESP32-DIV.ino:118	1
+MouseJack Inject	ESP32-DIV.ino:119	1
+Replay Attack	ESP32-DIV.ino:124	1
+SubGHz Jammer	ESP32-DIV.ino:125	1
+De Bruijn / Brute	ESP32-DIV.ino:126	1
+Jamming Detector	ESP32-DIV.ino:127	1
+Saved Profile	ESP32-DIV.ino:128	2
+Serial Monitor	ESP32-DIV.ino:133	1
+Update Firmware	ESP32-DIV.ino:134	1
+Touch Calibrate	ESP32-DIV.ino:135	1
+SD File Manager	ESP32-DIV.ino:136	2
+IR Remote	ESP32-DIV.ino:147	1
+RFID/NFC	ESP32-DIV.ino:148	2
+GPS	ESP32-DIV.ino:149	4
+Main Menu	ESP32-DIV.ino:150	3
+Card Reader	ESP32-DIV.ino:154	2
+Card Clone	ESP32-DIV.ino:155	1
+Erase	ESP32-DIV.ino:156	6
+Dump	ESP32-DIV.ino:157	11
+Decode Access	ESP32-DIV.ino:158	5
+Jam Reader	ESP32-DIV.ino:159	3
+Tag Disrupt	ESP32-DIV.ino:160	6
+Disrupt Emulate	ESP32-DIV.ino:161	3
+Wardriver	ESP32-DIV.ino:166	10
+Satellite Scanner	ESP32-DIV.ino:167	1
+Record	ESP32-DIV.ino:172	1
+Universal Controller	ESP32-DIV.ino:174	1
+Next Page	ESP32-DIV.ino:345	1
+Prev Page	ESP32-DIV.ino:345	1
+This feature requires ESP32-S3.	ESP32-DIV.ino:821	1
+PN532 not found. Check SPI wiring/pins.	ESP32-DIV.ino:3686	1
+by 	ESP32-DIV.ino:4248	2
+Board	ESP32-DIV.ino:4262	1
+Mail	ESP32-DIV.ino:4270	1
+GitHub	ESP32-DIV.ino:4278	1
+Web	ESP32-DIV.ino:4286	1
+SELECT / tap to go back	ESP32-DIV.ino:4293	1
+asdfghjkl^	KeyboardUI.cpp:35	1
+zxcvbnm #<	KeyboardUI.cpp:36	1
+QWERTYUIOP	KeyboardUI.cpp:41	1
+ASDFGHJKL^	KeyboardUI.cpp:42	1
+ZXCVBNM #<	KeyboardUI.cpp:43	1
+Back	KeyboardUI.cpp:205	86
+OK	KeyboardUI.cpp:213	22
+Orange	SettingsStore.cpp:11	1
+Green	SettingsStore.cpp:12	1
+Red	SettingsStore.cpp:13	1
+Cyan	SettingsStore.cpp:14	1
+Purple	SettingsStore.cpp:15	1
+Yellow	SettingsStore.cpp:16	1
+White	SettingsStore.cpp:17	1
+xMin	SettingsStore.cpp:50	3
+xMax	SettingsStore.cpp:50	3
+yMin	SettingsStore.cpp:51	3
+yMax	SettingsStore.cpp:51	3
+accentColor	SettingsStore.cpp:103	2
+neopixelEnabled	SettingsStore.cpp:104	2
+autoWifiScan	SettingsStore.cpp:106	2
+autoBleScan	SettingsStore.cpp:107	2
+BLE: low memory	bluetooth.cpp:78	1
+Exit and try again	bluetooth.cpp:81	1
+Exit	bluetooth.cpp:104	56
+Mode-	bluetooth.cpp:108	1
+Toggle	bluetooth.cpp:108	2
+Mode+	bluetooth.cpp:108	1
+Cal	bluetooth.cpp:112	1
+Scan	bluetooth.cpp:112	8
+Ch-	bluetooth.cpp:116	3
+Log	bluetooth.cpp:116	4
+Hop	bluetooth.cpp:116	2
+Ch+	bluetooth.cpp:116	3
+Prev	bluetooth.cpp:120	52
+Arm	bluetooth.cpp:120	1
+Play	bluetooth.cpp:120	1
+Next	bluetooth.cpp:120	52
+Clr	bluetooth.cpp:124	1
+Pause	bluetooth.cpp:124	4
+Pay	bluetooth.cpp:128	1
+Fire	bluetooth.cpp:128	1
+Type	bluetooth.cpp:154	1
+Power	bluetooth.cpp:154	2
+Galaxy Watch 4	bluetooth.cpp:212	2
+Galaxy Watch 5	bluetooth.cpp:213	2
+Galaxy Watch 6	bluetooth.cpp:214	2
+Airpods	bluetooth.cpp:374	2
+Airpods Pro	bluetooth.cpp:375	1
+Airpods Max	bluetooth.cpp:376	1
+Airpods Gen 2	bluetooth.cpp:377	1
+Airpods Gen 3	bluetooth.cpp:378	1
+Airpods Pro Gen 2	bluetooth.cpp:379	1
+PowerBeats	bluetooth.cpp:380	1
+PowerBeats Pro	bluetooth.cpp:381	1
+Beats Solo Pro	bluetooth.cpp:382	1
+Beats Buds	bluetooth.cpp:383	1
+Beats Flex	bluetooth.cpp:384	1
+BeatsX	bluetooth.cpp:385	1
+Beats Solo3	bluetooth.cpp:386	1
+Beats Studio3	bluetooth.cpp:387	1
+Beats StudioPro	bluetooth.cpp:388	1
+Beats FitPro	bluetooth.cpp:389	1
+Beats BudsPlus	bluetooth.cpp:390	1
+Google Smart Ctrl	bluetooth.cpp:394	1
+IND	bluetooth.cpp:401	2
+DIRECT HIGH	bluetooth.cpp:402	1
+SCAN	bluetooth.cpp:403	3
+NONCONN	bluetooth.cpp:404	1
+DIRECT LOW	bluetooth.cpp:405	1
+Adv Type:	bluetooth.cpp:442	2
+Adv:	bluetooth.cpp:447	1
+Device:	bluetooth.cpp:481	1
+[!] Advertising stopped	bluetooth.cpp:758	1
+[+] Device Type: 	bluetooth.cpp:779	1
+[+] Advertising Type: 	bluetooth.cpp:780	1
+[!] Advertising started	bluetooth.cpp:781	1
+[!!] System Diagnostics	bluetooth.cpp:895	1
+[+] System Ready!	bluetooth.cpp:904	3
+Stop	bluetooth.cpp:1283	18
+Start	bluetooth.cpp:1283	17
+Model	bluetooth.cpp:1284	1
+AirTag	bluetooth.cpp:1293	2
+AirTag Alt	bluetooth.cpp:1294	1
+MODEL	bluetooth.cpp:1392	1
+MAC	bluetooth.cpp:1394	2
+PROTO	bluetooth.cpp:1396	1
+Continuity 0x07	bluetooth.cpp:1400	1
+ACTIVITY	bluetooth.cpp:1405	4
+TX %lu	bluetooth.cpp:1424	1
+Unlock iPhone, stay nearby	bluetooth.cpp:1425	1
+Press Start to begin	bluetooth.cpp:1425	2
+[+] %s  %02X:%02X:%02X  #%lu	bluetooth.cpp:1552	1
+[*] Stopped	bluetooth.cpp:1566	2
+[+] AirTag Continuity live	bluetooth.cpp:1576	1
+[*] Model -> %s	bluetooth.cpp:1636	1
+[*] Ready	bluetooth.cpp:1694	1
+[*] Unlock iPhone, then Start	bluetooth.cpp:1695	1
+FindMy	bluetooth.cpp:1800	1
+NewAT	bluetooth.cpp:1801	1
+Apple	bluetooth.cpp:1802	1
+Clear	bluetooth.cpp:1811	5
+TYPE	bluetooth.cpp:1855	1
+RSSI	bluetooth.cpp:1859	3
+FOUND %d	bluetooth.cpp:1870	1
+LIVE	bluetooth.cpp:1873	2
+IDLE	bluetooth.cpp:1873	1
+Listening for AirTags...	bluetooth.cpp:1926	1
+Press Start to scan	bluetooth.cpp:1926	1
+FREE2MOVE	bluetooth.cpp:2368	2
+BTHC05	bluetooth.cpp:2369	1
+BT-HC05	bluetooth.cpp:2369	1
+BTHC06	bluetooth.cpp:2370	1
+BT-HC06	bluetooth.cpp:2370	1
+MLTBT05	bluetooth.cpp:2371	1
+MLT-BT05	bluetooth.cpp:2371	1
+BT04A	bluetooth.cpp:2372	1
+BT04-A	bluetooth.cpp:2372	1
+BTSPP	bluetooth.cpp:2373	1
+BT-SPP	bluetooth.cpp:2373	1
+CC41A	bluetooth.cpp:2374	1
+CC41-A	bluetooth.cpp:2374	1
+SPPCA	bluetooth.cpp:2375	1
+SPP-CA	bluetooth.cpp:2375	1
+LINVOR	bluetooth.cpp:2376	2
+HC03	bluetooth.cpp:2377	1
+HC-03	bluetooth.cpp:2377	1
+HC04	bluetooth.cpp:2378	1
+HC-04	bluetooth.cpp:2378	1
+HC05	bluetooth.cpp:2379	1
+HC-05	bluetooth.cpp:2379	1
+HC06	bluetooth.cpp:2380	1
+HC-06	bluetooth.cpp:2380	1
+HC08	bluetooth.cpp:2381	1
+HC-08	bluetooth.cpp:2381	1
+BT04	bluetooth.cpp:2382	1
+BT-04	bluetooth.cpp:2382	1
+BT05	bluetooth.cpp:2383	1
+BT-05	bluetooth.cpp:2383	1
+BT06	bluetooth.cpp:2384	1
+BT-06	bluetooth.cpp:2384	1
+BT08	bluetooth.cpp:2385	1
+BT-08	bluetooth.cpp:2385	1
+CC41	bluetooth.cpp:2386	2
+HM10	bluetooth.cpp:2387	1
+HM-10	bluetooth.cpp:2387	1
+HM11	bluetooth.cpp:2388	1
+HM-11	bluetooth.cpp:2388	1
+HM19	bluetooth.cpp:2389	1
+HM-19	bluetooth.cpp:2389	1
+AT09	bluetooth.cpp:2390	1
+AT-09	bluetooth.cpp:2390	1
+JDY08	bluetooth.cpp:2391	1
+JDY-08	bluetooth.cpp:2391	1
+JDY10	bluetooth.cpp:2392	1
+JDY-10	bluetooth.cpp:2392	1
+JDY16	bluetooth.cpp:2393	1
+JDY-16	bluetooth.cpp:2393	1
+JDY23	bluetooth.cpp:2394	1
+JDY-23	bluetooth.cpp:2394	1
+JDY31	bluetooth.cpp:2395	1
+JDY-31	bluetooth.cpp:2395	1
+No suspects yet	bluetooth.cpp:2493	1
+1 suspect nearby	bluetooth.cpp:2495	1
+%d suspects nearby	bluetooth.cpp:2497	1
+Scanning	bluetooth.cpp:2502	2
+Stopped	bluetooth.cpp:2502	11
+Suspect	bluetooth.cpp:2527	1
+%d dBm	bluetooth.cpp:2544	2
+Listening for known skimmer	bluetooth.cpp:2605	1
+Bluetooth module names...	bluetooth.cpp:2607	1
+scanning for suspects.	bluetooth.cpp:2607	1
+Looks for: HC-05, HM-10,	bluetooth.cpp:2609	1
+JDY, BT-05, and similar.	bluetooth.cpp:2611	1
+A match is a warning only,	bluetooth.cpp:2613	1
+not proof of a skimmer.	bluetooth.cpp:2615	1
+JDY	bluetooth.cpp:2680	1
+JDY-*	bluetooth.cpp:2681	1
+[ON]	bluetooth.cpp:3289	2
+[OFF]	bluetooth.cpp:3289	2
+MODE-	bluetooth.cpp:3290	2
+MODE+	bluetooth.cpp:3291	2
+[+] Mode changed to: 	bluetooth.cpp:3326	2
+BLE	bluetooth.cpp:3327	11
+[!] Jammer 	bluetooth.cpp:3337	2
+Activated	bluetooth.cpp:3338	2
+Deactivated	bluetooth.cpp:3338	2
+View	bluetooth.cpp:3458	4
+Scanning.	bluetooth.cpp:3555	8
+Wait a moment.	bluetooth.cpp:3568	4
+No devices found.	bluetooth.cpp:3669	1
+Press Rescan.	bluetooth.cpp:3671	7
+Rescan	bluetooth.cpp:3672	34
+Unknown	bluetooth.cpp:3693	7
+Devices:	bluetooth.cpp:3709	1
+Page %d/%d	bluetooth.cpp:3712	8
+Unknown Device	bluetooth.cpp:3754	1
+Device: 	bluetooth.cpp:3764	1
+MAC: 	bluetooth.cpp:3767	1
+RSSI: 	bluetooth.cpp:3770	2
+ dBm	bluetooth.cpp:3770	3
+Tx Power: 	bluetooth.cpp:3773	1
+Service UUID: 	bluetooth.cpp:3778	1
+No Service UUID	bluetooth.cpp:3782	1
+Manufacturer: 	bluetooth.cpp:3788	1
+No Manufacturer Data	bluetooth.cpp:3792	1
+Service Data: 	bluetooth.cpp:3798	1
+No Service Data	bluetooth.cpp:3802	1
+bgBleScan	bluetooth.cpp:4005	1
+[!] Calibrating noise floor...	bluetooth.cpp:4246	1
+[+] Calibrate done  Ch	bluetooth.cpp:4279	1
+GHz	bluetooth.cpp:4279	1
+[!] Scan refresh...	bluetooth.cpp:4283	1
+[+] Scan done  	bluetooth.cpp:4313	1
+ hit(s)  peak Ch	bluetooth.cpp:4313	1
+[*] Scan done  no carriers	bluetooth.cpp:4315	1
+2.4GHz Scanner	bluetooth.cpp:4341	1
+Scan interrupted by user	bluetooth.cpp:4415	1
+Output interrupted by user	bluetooth.cpp:4455	1
+2.4 GHz Spectrum	bluetooth.cpp:4609	1
+WiFi Ch1	bluetooth.cpp:4651	1
+WiFi Ch6	bluetooth.cpp:4654	1
+WiFi Ch11	bluetooth.cpp:4657	1
+RC/Video	bluetooth.cpp:4660	1
+ISM	bluetooth.cpp:4662	1
+Ch 	bluetooth.cpp:4666	1
+RF Status	bluetooth.cpp:4724	1
+Activity	bluetooth.cpp:4725	5
+Range: 2.4-2.528 GHz  %d ch	bluetooth.cpp:4733	1
+State: Monitoring	bluetooth.cpp:4735	1
+Peak: none	bluetooth.cpp:4761	1
+Ch --  --	bluetooth.cpp:4762	2
+Strength: 0%	bluetooth.cpp:4763	1
+Peak: 	bluetooth.cpp:4765	1
+ GHz	bluetooth.cpp:4765	1
+Strength: 	bluetooth.cpp:4767	1
+Active: 	bluetooth.cpp:4770	1
+ channel(s)	bluetooth.cpp:4770	1
+Display interrupted by user	bluetooth.cpp:4889	1
+Peak: scanning...	bluetooth.cpp:4936	1
+Strength: --	bluetooth.cpp:4938	1
+Active: 0 channel(s)	bluetooth.cpp:4939	1
+[+] Scanner ready	bluetooth.cpp:4941	1
+WIFI	bluetooth.cpp:5207	2
+USB	bluetooth.cpp:5208	1
+Video	bluetooth.cpp:5209	1
+RC	bluetooth.cpp:5210	1
+ZIGBEE	bluetooth.cpp:5211	1
+NRF24	bluetooth.cpp:5212	1
+Capture	bluetooth.cpp:5825	1
+Packets	bluetooth.cpp:5827	1
+Ch	bluetooth.cpp:5830	4
+Pkts	bluetooth.cpp:5830	1
+SD	bluetooth.cpp:5830	1
+Mode	bluetooth.cpp:5830	3
+%u  %s GHz	bluetooth.cpp:5849	1
+%lu  %lu/s	bluetooth.cpp:5854	1
+not available	bluetooth.cpp:5866	1
+logging off	bluetooth.cpp:5868	1
+Fixed	bluetooth.cpp:5871	1
+  |  Sniffing	bluetooth.cpp:5872	1
+  |  Stopped	bluetooth.cpp:5872	1
++ ch	bluetooth.cpp:5935	2
+[*] Hop enabled	bluetooth.cpp:6024	1
+[*] Fixed channel	bluetooth.cpp:6026	1
+[!] SD open failed	bluetooth.cpp:6038	1
+[+] SD logging on	bluetooth.cpp:6040	1
+[*] SD logging off	bluetooth.cpp:6044	1
+[+] ESB sniffer ready	bluetooth.cpp:6224	1
+[+] Logging to SD	bluetooth.cpp:6238	1
+[!] No SD card	bluetooth.cpp:6240	1
+[*] No packets yet	bluetooth.cpp:6573	1
+    Arm, then Prev/Next	bluetooth.cpp:6575	1
+ ch	bluetooth.cpp:6588	2
+ hop	bluetooth.cpp:6654	1
+Playing	bluetooth.cpp:6662	1
+Armed	bluetooth.cpp:6664	1
+Idle	bluetooth.cpp:6666	2
+Replay	bluetooth.cpp:6684	1
+Select	bluetooth.cpp:6686	2
+Saved	bluetooth.cpp:6690	2
+State	bluetooth.cpp:6690	3
+[!] No capture selected	bluetooth.cpp:6819	1
+[>] Play ch	bluetooth.cpp:6829	1
+[+] Replay done	bluetooth.cpp:6850	1
+[+] Armed — capturing	bluetooth.cpp:6859	1
+[*] Capture paused	bluetooth.cpp:6862	1
+[*] Captures cleared	bluetooth.cpp:6875	1
+[+] ESB Replay ready	bluetooth.cpp:7078	1
+[*] Tap Select or Prev/Next	bluetooth.cpp:7079	1
+Logitech	bluetooth.cpp:7396	2
+Microsoft	bluetooth.cpp:7397	1
+Amazon	bluetooth.cpp:7398	1
+nRF HID	bluetooth.cpp:7399	1
+Scan Status	bluetooth.cpp:7531	1
+Devices	bluetooth.cpp:7533	1
+Found	bluetooth.cpp:7535	1
+%u  %lu pkts	bluetooth.cpp:7554	1
+%u  Vuln %u	bluetooth.cpp:7559	1
+Channel hop	bluetooth.cpp:7564	1
+Paused	bluetooth.cpp:7567	1
+ VULN	bluetooth.cpp:7591	2
+[*] Waiting for HID traffic...	bluetooth.cpp:7611	1
+[*] List cleared	bluetooth.cpp:7801	1
+[*] Paused	bluetooth.cpp:7809	1
+[+] Scanning	bluetooth.cpp:7812	1
+[+] MouseJack Scan ready	bluetooth.cpp:7964	1
+[*] Hopping Unifying channels	bluetooth.cpp:7965	1
+Hello World!	bluetooth.cpp:8063	1
+ESP32-DIV	bluetooth.cpp:8065	7
+CiferTech	bluetooth.cpp:8066	1
+none — run Scan	bluetooth.cpp:8269	1
+from Scan / rescan	bluetooth.cpp:8270	1
+Injecting...	bluetooth.cpp:8278	1
+Scan ch%u p%02X	bluetooth.cpp:8281	1
+Ready	bluetooth.cpp:8284	5
+Inject	bluetooth.cpp:8301	1
+Target	bluetooth.cpp:8305	1
+Payload	bluetooth.cpp:8305	1
+nRF	bluetooth.cpp:8342	1
+[+] Scanning for Unifying HID	bluetooth.cpp:8470	1
+[*] Scan stop — 	bluetooth.cpp:8479	1
+ targets	bluetooth.cpp:8479	1
+[!] No target selected	bluetooth.cpp:8577	1
+[>] Fire -> 	bluetooth.cpp:8589	1
+[+] Done (	bluetooth.cpp:8624	1
+ chars)	bluetooth.cpp:8624	1
+[*] Payload: 	bluetooth.cpp:8647	1
+[+] MouseJack Inject ready	bluetooth.cpp:8825	1
+[*] Imported 	bluetooth.cpp:8827	1
+ from scanner	bluetooth.cpp:8827	1
+[*] Fire/Scan to find targets	bluetooth.cpp:8829	1
+BLE Scanning	bluetooth.cpp:9012	1
+BT Scanning	bluetooth.cpp:9012	1
+ | Dev: 	bluetooth.cpp:9013	1
+ Sus: 	bluetooth.cpp:9013	1
+BT	bluetooth.cpp:9093	5
+ -> Jamming Suspected (	bluetooth.cpp:9094	1
+ -> MAC Spoofing Suspected (BLE): 	bluetooth.cpp:9104	1
+Max devices reached!	bluetooth.cpp:9119	1
+ dBm, 	bluetooth.cpp:9148	2
+ -> Flooding Detected (	bluetooth.cpp:9157	1
+ -> Beacon Spoofing (BLE): 	bluetooth.cpp:9171	1
+ -> Malformed Packet (BLE): 	bluetooth.cpp:9183	1
+ -> Possible Spoofing (	bluetooth.cpp:9196	1
+Device list reset	bluetooth.cpp:9303	2
+Bluetooth Sniffer Ready	bluetooth.cpp:9378	1
+FILTER MAC 	bluetooth.cpp:9413	1
+FILTER SUSPICIOUS	bluetooth.cpp:9415	1
+RESET	bluetooth.cpp:9417	1
+BLE Scan Started T:	bluetooth.cpp:9506	1
+Classic BT Scan Started T:	bluetooth.cpp:9513	1
+ESP32S3 Ducky	ducky.cpp:50	1
+Reload	ducky.cpp:144	3
+Open	ducky.cpp:144	7
+Delete	ducky.cpp:146	11
+Run	ducky.cpp:146	2
+List	ducky.cpp:146	1
+REM	ducky.cpp:350	2
+Name:	ducky.cpp:352	4
+Description:	ducky.cpp:353	2
+ENTER	ducky.cpp:446	3
+RETURN	ducky.cpp:446	2
+ESC	ducky.cpp:447	2
+ESCAPE	ducky.cpp:447	1
+TAB	ducky.cpp:448	2
+SPACE	ducky.cpp:449	2
+BACKSPACE	ducky.cpp:450	2
+DELETE	ducky.cpp:450	2
+UP	ducky.cpp:451	4
+DOWN	ducky.cpp:452	4
+LEFT	ducky.cpp:453	4
+RIGHT	ducky.cpp:454	4
+HOME	ducky.cpp:455	2
+END	ducky.cpp:456	2
+PGUP	ducky.cpp:457	2
+PAGEUP	ducky.cpp:457	2
+PGDN	ducky.cpp:458	2
+PAGEDOWN	ducky.cpp:458	2
+CTRL	ducky.cpp:468	2
+CONTROL	ducky.cpp:468	2
+ALT	ducky.cpp:469	2
+SHIFT	ducky.cpp:470	2
+GUI	ducky.cpp:471	2
+WIN	ducky.cpp:471	2
+WINDOWS	ducky.cpp:471	2
+CMD	ducky.cpp:471	1
+DELAY	ducky.cpp:495	1
+DEFAULTDELAY	ducky.cpp:496	1
+STRING	ducky.cpp:498	1
+Unknown key: 	ducky.cpp:502	3
+Missing key after modifiers	ducky.cpp:508	1
+REPEAT	ducky.cpp:520	1
+Unknown command: 	ducky.cpp:524	1
+BLE not connected	ducky.cpp:529	1
+SD not mounted	ducky.cpp:530	13
+Open failed	ducky.cpp:531	8
+Executing…	ducky.cpp:538	1
+File:	ducky.cpp:539	1
+Done!	ducky.cpp:572	4
+BLE: Connected	ducky.cpp:612	1
+BLE: Not connected	ducky.cpp:612	1
+SD: OK	ducky.cpp:616	1
+SD: Not mounted	ducky.cpp:616	1
+SD card removed	ducky.cpp:668	1
+Returning...	ducky.cpp:668	3
+Double-tap to execute	ducky.cpp:752	1
+%lukB	ducky.cpp:796	3
+(no description)	ducky.cpp:803	2
+BLE Ducky	ducky.cpp:916	1
+Refresh	ducky.cpp:938	3
+Script details	ducky.cpp:948	1
+No script selected	ducky.cpp:957	1
+Use 'Refresh' to scan for scripts	ducky.cpp:960	1
+Size:	ducky.cpp:979	2
+Path:	ducky.cpp:984	2
+No description available	ducky.cpp:995	1
+Execute	ducky.cpp:1017	1
+Info	ducky.cpp:1028	5
+Default Delay:	ducky.cpp:1045	1
+BLE Status:	ducky.cpp:1050	1
+Connected	ducky.cpp:1052	1
+Disconnected	ducky.cpp:1052	1
+SD Status:	ducky.cpp:1056	1
+Mounted	ducky.cpp:1058	1
+Not mounted	ducky.cpp:1058	1
+Scripts Found:	ducky.cpp:1062	1
+Device Name:	ducky.cpp:1066	1
+Use icons above for quick actions	ducky.cpp:1072	1
+Touch and hold for more options	ducky.cpp:1074	1
+Delete this script?	ducky.cpp:1094	1
+(This cannot be undone)	ducky.cpp:1096	1
+Yes	ducky.cpp:1103	1
+No	ducky.cpp:1104	1
+ESP32 Community	ducky.cpp:1133	1
+SD card not detected	ducky.cpp:1174	1
+SD mount failed	ducky.cpp:1222	1
+Not paired/connected	ducky.cpp:1330	3
+Error: 	ducky.cpp:1337	4
+GLO	gps.cpp:205	1
+GAL	gps.cpp:207	1
+BDS	gps.cpp:209	1
+QZS	gps.cpp:211	1
+NOFIX	gps.cpp:609	1
+FIX 3D	gps.cpp:613	2
+FIX 2D	gps.cpp:613	2
+Zenith	gps.cpp:668	1
+GL	gps.cpp:730	1
+GA	gps.cpp:730	1
+BD	gps.cpp:731	1
+QZ	gps.cpp:731	1
+ring=fix	gps.cpp:747	1
+Split	gps.cpp:835	2
+Sky	gps.cpp:835	2
+Signals	gps.cpp:835	2
+Touch: L/R view  center scroll	gps.cpp:871	1
+Touch: edge L/R switches view	gps.cpp:873	1
+SELECT or bottom tap exits	gps.cpp:877	1
+GNSS Satellites	gps.cpp:1063	1
+no GSV	gps.cpp:1072	1
+Center=overhead  Edge=horizon	gps.cpp:1083	1
+SV%02d S%02d	gps.cpp:1101	2
+UTC	gps.cpp:1105	2
+DOP	gps.cpp:1106	2
+FIX	gps.cpp:1111	3
+Strongest signals	gps.cpp:1117	1
+Waiting for position / GGA	gps.cpp:1160	1
+Display buffer failed	gps.cpp:1208	1
+Setup	gps.cpp:1422	2
+RSS	gps.cpp:1487	1
+Upload	gps.cpp:1490	2
+Save	gps.cpp:1490	5
+WiGLE	gps.cpp:1490	21
+Startup failed	gps.cpp:1601	1
+(hidden)	gps.cpp:1741	4
+W ch%2d %3ddBm %s	gps.cpp:1743	1
+B %3ddBm %s	gps.cpp:1750	1
+OPEN	gps.cpp:1882	12
+WEP	gps.cpp:1884	5
+OTHER	gps.cpp:1900	3
+WiFi only	gps.cpp:1907	1
+BLE only	gps.cpp:1909	1
+WiFi+BLE	gps.cpp:1911	1
+Wardrive	gps.cpp:2131	4
+REC	gps.cpp:2136	1
+OFF	gps.cpp:2138	4
+BG	gps.cpp:2143	2
+ROWS	gps.cpp:2159	1
+%lu	gps.cpp:2161	3
+SCANS	gps.cpp:2168	1
+CSV	gps.cpp:2187	1
+no file	gps.cpp:2190	1
+WAIT	gps.cpp:2225	1
+Sats %u  HDOP %.1f  Alt %.0fm	gps.cpp:2229	1
+Sats %u  HDOP %.1f	gps.cpp:2232	1
+No fix yet	gps.cpp:2240	1
+%ums cap %d	gps.cpp:2263	1
+Both	gps.cpp:2342	1
+Rows -	gps.cpp:2365	1
+Rows +	gps.cpp:2372	1
+WiGLE cfg	gps.cpp:2389	1
+%lu ms	gps.cpp:2425	1
+INTERVAL	gps.cpp:2426	1
+%d rows	gps.cpp:2432	1
+ROW CAP	gps.cpp:2433	1
+API name and token are required.	gps.cpp:2561	1
+Cannot create /config on SD.	gps.cpp:2565	1
+AUTO	gps.cpp:2576	2
+^ caps, # sym	gps.cpp:2594	1
+Del	gps.cpp:2601	2
+Cannot be empty	gps.cpp:2605	1
+WiGLE config	gps.cpp:2654	1
+Back  Check = save to SD	gps.cpp:2658	1
+(empty)	gps.cpp:2671	1
+API name	gps.cpp:2675	2
+API token	gps.cpp:2676	2
+Wi-Fi SSID	gps.cpp:2677	2
+Wi-Fi password	gps.cpp:2678	2
+Auto Wi-Fi ON (tap to edit SSID)	gps.cpp:2683	1
+Auto Wi-Fi OFF (tap for saved NVS)	gps.cpp:2684	1
+[ESS]	gps.cpp:2749	2
+[WEP][ESS]	gps.cpp:2755	1
+[WPA-PSK-CCMP][ESS]	gps.cpp:2757	1
+[WPA2-PSK-CCMP][ESS]	gps.cpp:2759	1
+[WPA2-PSK-CCMP][WPA-PSK-CCMP][ESS]	gps.cpp:2761	1
+[WPA2-EAP-CCMP][ESS]	gps.cpp:2763	1
+[WPA3-SAE-CCMP][ESS]	gps.cpp:2765	1
+[WPA2-PSK-CCMP][WPA3-SAE-CCMP][ESS]	gps.cpp:2767	1
+[%s][ESS]	gps.cpp:2769	1
+WigleWifi-1.6,appRelease=1.0,model=ESP32-DIV,release=1.0,device=wardrive,display=,board=ESP32,brand=ESP32-DIV,star=Sol,body=3,subBody=0\r\n	gps.cpp:2843	1
+MAC,SSID,AuthMode,FirstSeen,Channel,Frequency,RSSI,CurrentLatitude,CurrentLongitude,AltitudeMeters,AccuracyMeters,RCOIs,MfgrId,Type\r\n	gps.cpp:2845	1
+,%s,%d,%d,%s,%s,%s,%d,%.2f,,,WIFI\r\n	gps.cpp:2912	1
+Misc [LE]	gps.cpp:2921	1
+,%s,0,,%s,%s,%s,%d,%.2f,,,BLE\r\n	gps.cpp:2922	1
+TLS connect failed	gps.cpp:3020	1
+----esp32divWigle7aF3	gps.cpp:3025	1
+--%s\r\nContent-Disposition: form-data; name="donate"\r\n\r\nfalse\r\n	gps.cpp:3028	1
+User-Agent: ESP32-DIV-Wardrive/1\r\n	gps.cpp:3044	1
+Authorization: Basic %s\r\n	gps.cpp:3045	1
+No HTTP status %.80s	gps.cpp:3091	1
+SD:/config/wigle.txt — line1: WiGLE API name, line2: token. If this ESP32 already joined Wi‑Fi once, stop at line 2. Else add line3=SSID line4=password. Optional line3 AUTO or - uses saved Wi‑Fi only.	gps.cpp:3111	1
+Auth encode failed.	gps.cpp:3119	1
+WiGLE: start	gps.cpp:3123	1
+WiFi failed. Connect this device to Wi‑Fi once in another tool, or add SSID + password on lines 3–4 of wigle.txt.	gps.cpp:3150	1
+WiFi connect failed (check wigle.txt SSID/pass).	gps.cpp:3152	1
+WiGLE: WiFi OK	gps.cpp:3159	1
+Could not write temp CSV on SD.	gps.cpp:3162	1
+WiGLE: convert	gps.cpp:3168	1
+Could not read ward CSV or convert.	gps.cpp:3172	1
+Converted file empty or missing.	gps.cpp:3187	1
+WiGLE: POST	gps.cpp:3204	1
+Upload OK. Check wigle.net uploads.	gps.cpp:3216	1
+Upload failed.	gps.cpp:3218	1
+WiFi: 0 AP	gps.cpp:3255	1
+WIFI,	gps.cpp:3276	1
+BLE: no scan	gps.cpp:3314	1
+BLE: 0 dev	gps.cpp:3321	1
+BLE,	gps.cpp:3337	1
+epoch_ms,utc,date,lat,lon,alt_m,fix,sats,hdop,radio,ssid,bssid,ch,rssi_dbm,auth	gps.cpp:3448	2
+Background run already active.	gps.cpp:3503	1
+SD required for background log.	gps.cpp:3507	1
+Could not start background task.	gps.cpp:3518	1
+Running in background. Open Wardriver to stop.	gps.cpp:3521	1
+SD required	gps.cpp:3603	1
+SD card required. Insert card and try again.	gps.cpp:3604	1
+WiFi + BLE logging	gps.cpp:3615	1
+Could not create log file on SD.	gps.cpp:3652	1
+Could not start scan worker.	gps.cpp:3663	1
+CSV %s	gps.cpp:3670	1
+GPS: fix	gps.cpp:3702	1
+GPS: lost	gps.cpp:3702	1
+Turn Auto Wi-Fi off (tap bottom row) to edit SSID.	gps.cpp:3774	1
+Turn Auto Wi-Fi off to edit password.	gps.cpp:3780	1
+WiGLE: auto Wi-Fi ON	gps.cpp:3790	1
+WiGLE: auto Wi-Fi OFF	gps.cpp:3790	1
+WiGLE cfg: back	gps.cpp:3794	1
+WiGLE cfg: saved	gps.cpp:3800	1
+Pick: WiFi	gps.cpp:3810	1
+Pick: BLE	gps.cpp:3813	1
+Pick: WiFi+BLE	gps.cpp:3816	1
+Scan %lums	gps.cpp:3820	2
+Cap %d	gps.cpp:3830	2
+Stop background wardriver first.	gps.cpp:3839	2
+No CSV (foreground log only).	gps.cpp:3841	2
+WiGLE: upload tap	gps.cpp:3843	2
+SD required for WiGLE config.	gps.cpp:3852	2
+WiGLE editor	gps.cpp:3859	2
+Setup: back	gps.cpp:3887	1
+Setup: saved	gps.cpp:3892	1
+Cfg %lums %s cap%d	gps.cpp:3896	1
+Open setup	gps.cpp:3905	1
+BG log ON	gps.cpp:3915	1
+BG log OFF	gps.cpp:3915	1
+Log ON	gps.cpp:3919	1
+Log OFF	gps.cpp:3919	1
+Stop background	gps.cpp:3924	1
+Turn logging on (play), then tap RSS for Auto.	gps.cpp:3933	1
+Handoff to BG	gps.cpp:3935	1
+Rep-	ir.cpp:43	1
+Send	ir.cpp:43	2
+Rep+	ir.cpp:43	1
+TX	ir.cpp:47	3
+Browse	ir.cpp:51	1
+FIT	ir.cpp:162	1
+Live IR Scope	ir.cpp:193	3
+Waveform 	ir.cpp:195	1
+[*] Graph pan -	ir.cpp:295	1
+[*] Graph pan +	ir.cpp:298	1
+[*] Zoom 	ir.cpp:301	3
+Signal Status	ir.cpp:421	1
+Carrier: 	ir.cpp:430	2
+ kHz IR	ir.cpp:430	2
+Graph: +/- zoom  tap L/R pan	ir.cpp:436	1
+Repeat: 	ir.cpp:452	1
+   Auto: 	ir.cpp:453	1
+ON	ir.cpp:453	3
+State: Listening	ir.cpp:457	1
+Type: --	ir.cpp:458	1
+Key: --	ir.cpp:459	1
+Raw: --	ir.cpp:460	1
+State: Captured	ir.cpp:465	1
+Type: 	ir.cpp:466	1
+Key: 	ir.cpp:471	1
+Raw: 	ir.cpp:472	1
+ pulses  Bits: 	ir.cpp:473	1
+%lums	ir.cpp:661	1
+TV	ir.cpp:723	3
+AC	ir.cpp:723	3
+Lamp	ir.cpp:723	1
+Fan	ir.cpp:723	1
+Receiver	ir.cpp:723	1
+Projector	ir.cpp:723	1
+Mute	ir.cpp:723	1
+VolUp	ir.cpp:723	1
+VolDn	ir.cpp:723	1
+[!] Name this IR capture	ir.cpp:782	1
+(max 15 chars, ^ caps, # sym)	ir.cpp:783	2
+Shuffle	ir.cpp:790	4
+Name cannot be empty!	ir.cpp:794	2
+IR Record	ir.cpp:892	1
+[*] Auto 	ir.cpp:928	1
+[!] No capture for auto	ir.cpp:931	1
+[!] Sending...	ir.cpp:985	1
+State: Sending	ir.cpp:986	1
+[+] Send done	ir.cpp:994	1
+IR	ir.cpp:1005	10
+No capture to save yet.	ir.cpp:1005	1
+SD not available.	ir.cpp:1009	1
+Cannot create /ir	ir.cpp:1013	1
+[!] Saving...	ir.cpp:1022	1
+Too many files in /ir	ir.cpp:1026	1
+Open file failed	ir.cpp:1044	1
+Write failed	ir.cpp:1053	5
+[+] Saved 	ir.cpp:1057	1
+Address	ir.cpp:1141	1
+Addr	ir.cpp:1141	1
+Command	ir.cpp:1142	1
+Cmd	ir.cpp:1142	1
+[+] Signal captured	ir.cpp:1164	1
+[+] IR Record ready	ir.cpp:1212	1
+[*] Point remote and press	ir.cpp:1213	1
+Read hdr failed	ir.cpp:1425	1
+Bad file	ir.cpp:1427	1
+Bad rawLen	ir.cpp:1429	1
+Bad khz	ir.cpp:1430	1
+Seek failed	ir.cpp:1438	2
+Read raw failed	ir.cpp:1440	1
+SD not available	ir.cpp:1457	2
+No /ir	ir.cpp:1465	1
+Open /ir failed	ir.cpp:1474	1
+No IR captures	ir.cpp:1497	1
+Profile %d/%d	ir.cpp:1550	2
+Read failed:	ir.cpp:1609	2
+Type:	ir.cpp:1617	3
+kHz:	ir.cpp:1621	1
+%ukHz	ir.cpp:1623	1
+Bits:	ir.cpp:1626	2
+Raw:	ir.cpp:1630	1
+Val:	ir.cpp:1635	3
+SRC:	ir.cpp:1642	2
+Press Delete again to confirm	ir.cpp:1651	2
+No profiles on SD.	ir.cpp:1726	3
+Read failed	ir.cpp:1740	6
+Raw read failed	ir.cpp:1747	1
+Sending...	ir.cpp:1756	2
+Delete FAILED	ir.cpp:1787	2
+PWR	ir.cpp:2043	2
+MUTE	ir.cpp:2044	2
+VOL+	ir.cpp:2045	1
+VOL-	ir.cpp:2046	1
+CH+	ir.cpp:2047	1
+CH-	ir.cpp:2048	1
+BACK	ir.cpp:2054	2
+POWER	ir.cpp:2158	1
+VOLUP	ir.cpp:2160	1
+VOLUMEUP	ir.cpp:2160	1
+VOLPLUS	ir.cpp:2160	1
+VUP	ir.cpp:2160	1
+VOLP	ir.cpp:2160	1
+VOLDN	ir.cpp:2161	1
+VOLDOWN	ir.cpp:2161	1
+VOLUMEDOWN	ir.cpp:2161	1
+VOLMINUS	ir.cpp:2161	1
+VDN	ir.cpp:2161	1
+VOLM	ir.cpp:2161	1
+CHUP	ir.cpp:2162	1
+CHANUP	ir.cpp:2162	1
+CHANNELUP	ir.cpp:2162	1
+CHPLUS	ir.cpp:2162	1
+CHDN	ir.cpp:2163	1
+CHDOWN	ir.cpp:2163	1
+CHANDOWN	ir.cpp:2163	1
+CHANNELDOWN	ir.cpp:2163	1
+CHMINUS	ir.cpp:2163	1
+DN	ir.cpp:2165	1
+SELECT	ir.cpp:2168	1
+EXIT	ir.cpp:2169	1
+NEC	ir.cpp:2175	1
+NECLIKE	ir.cpp:2176	1
+SONY	ir.cpp:2177	1
+SIRC	ir.cpp:2177	1
+SAMSUNG	ir.cpp:2178	1
+SAMSUNG32	ir.cpp:2178	1
+SAMSUNG36	ir.cpp:2178	1
+LG	ir.cpp:2179	1
+LG2	ir.cpp:2180	1
+JVC	ir.cpp:2181	1
+DENON	ir.cpp:2182	1
+PANASONIC	ir.cpp:2183	1
+KASEIKYO	ir.cpp:2183	1
+RC5	ir.cpp:2184	1
+RC5X	ir.cpp:2184	1
+RC6	ir.cpp:2185	1
+PIONEER	ir.cpp:2186	1
+DISH	ir.cpp:2187	3
+GICABLE	ir.cpp:2188	1
+EPSON	ir.cpp:2189	1
+AVR	ir.cpp:2198	2
+RECEIVER	ir.cpp:2198	1
+SOUNDBAR	ir.cpp:2198	1
+PROJECTOR	ir.cpp:2199	2
+XBOX	ir.cpp:2200	1
+PLAYSTATION	ir.cpp:2200	1
+GAME	ir.cpp:2200	1
+AIR	ir.cpp:2201	1
+CABLE	ir.cpp:2202	1
+STB	ir.cpp:2202	2
+UNKNOWN	ir.cpp:2213	2
+Samsung TV (common)	ir.cpp:2223	1
+LG TV (common)	ir.cpp:2243	1
+Sony TV (common)	ir.cpp:2263	1
+Xbox 360	ir.cpp:2277	1
+Epson Projector	ir.cpp:2286	1
+JVC VCR	ir.cpp:2295	1
+Denon AVR	ir.cpp:2304	2
+Panasonic	ir.cpp:2322	1
+Pioneer	ir.cpp:2331	1
+GI Cable	ir.cpp:2349	1
+Built-in profiles	ir.cpp:2356	1
+JSON parse failed	ir.cpp:2371	1
+Bad protocol	ir.cpp:2446	1
+No profiles	ir.cpp:2479	2
+Open /ir_profiles.json failed	ir.cpp:2489	1
+Loaded 	ir.cpp:2495	2
+ profiles	ir.cpp:2495	2
+No /ir_profiles.json or /ir_profiles/	ir.cpp:2499	1
+Open /ir_profiles failed	ir.cpp:2501	1
+No profiles in /ir_profiles/	ir.cpp:2521	1
+SD: 	ir.cpp:2533	1
+Built-in (SD: 	ir.cpp:2537	1
+Built-in	ir.cpp:2538	2
+Profile	ir.cpp:2570	2
+Idx:	ir.cpp:2590	1
+Src:	ir.cpp:2611	1
+SD card	ir.cpp:2614	1
+Select Category	ir.cpp:2624	1
+Brand:	ir.cpp:2626	1
+ALL	ir.cpp:2629	4
+Profile:	ir.cpp:2633	1
+Add SD profiles:	ir.cpp:2868	1
+Key not available in this profile	ir.cpp:2918	1
+Protocol not enabled in build	ir.cpp:2927	1
+PN532 0x%06lX	rfid.cpp:65	1
+Next >	rfid.cpp:393	1
+NFC Status	rfid.cpp:844	1
+Tag Details	rfid.cpp:851	1
+Protocol: ISO14443A	rfid.cpp:865	1
+Reader: 	rfid.cpp:867	1
+Reader: PN532	rfid.cpp:869	1
+INFO	rfid.cpp:948	1
+PROGRESS	rfid.cpp:948	8
+RESULT	rfid.cpp:949	2
+LEFT: Back   SELECT: action	rfid.cpp:997	1
+LEFT / SELECT: close	rfid.cpp:997	1
+Mode: 	rfid.cpp:1010	1
+WARN	rfid.cpp:1095	2
+No tag detected	rfid.cpp:1098	1
+Waiting for tag...	rfid.cpp:1222	1
+[*] Waiting for tag...	rfid.cpp:1228	1
+WORK	rfid.cpp:1236	2
+Details	rfid.cpp:1287	1
+CAUTION	rfid.cpp:1309	1
+DETAILS	rfid.cpp:1309	1
+Fail	rfid.cpp:1334	1
+Timeout	rfid.cpp:1334	3
+Skipped	rfid.cpp:1335	4
+No tag	rfid.cpp:1335	1
+Unsupported	rfid.cpp:1335	3
+Aborted	rfid.cpp:1336	1
+No write	rfid.cpp:1336	1
+Lost	rfid.cpp:1337	1
+Incomplete	rfid.cpp:1337	1
+RFID	rfid.cpp:1355	1
+DONE	rfid.cpp:1367	1
+Done	rfid.cpp:1371	5
+Complete	rfid.cpp:1371	1
+READY	rfid.cpp:1421	1
+Tag left the field during dump\n(at block/page %u).\n\nKeep the tag on the coil until reading finishes.	rfid.cpp:1493	1
+Tag lost	rfid.cpp:1496	2
+MIFARE Classic	rfid.cpp:1533	1
+Ultralight	rfid.cpp:1535	1
+NTAG	rfid.cpp:1537	1
+DESFire	rfid.cpp:1539	1
+Sector 0 block 0 (read with key A = FF FF FF FF FF FF):\n%02X %02X %02X %02X %02X %02X %02X %02X\n%02X %02X %02X %02X %02X %02X %02X %02X	rfid.cpp:1555	1
+[*] Waiting for external reader...	rfid.cpp:1617	1
+No external reader in %lu s.\nTap Ready to wait again.	rfid.cpp:1640	1
+[*] Ready — waiting for reader...	rfid.cpp:1645	1
+No ISO14443A tag in %lu s.\nTap Ready to listen again.	rfid.cpp:1674	1
+[*] Ready — listening again...	rfid.cpp:1679	1
+Clears MIFARE Classic data block 4 (16 bytes to 00) using default key A.\n\nUltralight / NTAG are not erased by this mode.\n\nHold a Classic tag on the coil.	rfid.cpp:1689	1
+Cancel	rfid.cpp:1696	18
+Classic tag — block 4 erase	rfid.cpp:1697	1
+Tag detected	rfid.cpp:1706	5
+[+] Tag detected 	rfid.cpp:1707	4
+This erase only targets MIFARE Classic.	rfid.cpp:1712	1
+Auth failed	rfid.cpp:1720	1
+Could not authenticate block 4 with key A.	rfid.cpp:1720	1
+Block 4 write was rejected.	rfid.cpp:1725	1
+UID %s\nBlock 4 cleared (16 bytes zero).	rfid.cpp:1731	1
+Reads Classic blocks 0–63 or UL/NTAG user pages.\n\nSummary here; full hex prints on Serial Monitor.\n\nPresent tag on the coil.	rfid.cpp:1737	1
+Present tag to dump	rfid.cpp:1745	1
+Reading Classic blocks	rfid.cpp:1766	1
+Reading MIFARE Classic blocks 0–63.\nFull hex on Serial Monitor.	rfid.cpp:1767	1
+Block %u / 63	rfid.cpp:1771	1
+Dumping MIFARE Classic	rfid.cpp:1772	1
+Reading block %u of 63.\nFull hex on Serial Monitor.	rfid.cpp:1774	1
+Dump aborted.	rfid.cpp:1780	2
+Reading user pages	rfid.cpp:1810	1
+Reading Ultralight / NTAG user pages.\nFull hex on Serial Monitor.	rfid.cpp:1811	1
+Page %u / %u	rfid.cpp:1815	3
+Dumping pages	rfid.cpp:1816	1
+Reading page %u of %u.\nFull hex on Serial Monitor.	rfid.cpp:1818	1
+Dump targets Classic or Ultralight/NTAG.\nTag did not match.	rfid.cpp:1853	1
+No blocks/pages could be read.\nCheck tag position and keys.	rfid.cpp:1863	1
+UID: %s\nType: %s\n\nOnly %d of %d blocks read before tag left the field.	rfid.cpp:1870	1
+UID: %s\nType: %s\n\nSegments read OK: %d%s\nBlocks/pages with any non-zero byte: %d\n\n%sOpen Serial Monitor for full hex.	rfid.cpp:1879	1
+ (partial — some blocks need other keys)	rfid.cpp:1883	1
+Some blocks were skipped (auth/key).\n	rfid.cpp:1884	1
+Reads MIFARE Classic sector 1 trailer (block 7) and shows raw access bytes.\nUses default keys A/B.\n\nPresent a Classic tag on the coil.	rfid.cpp:1890	1
+Classic tag	rfid.cpp:1898	1
+Only MIFARE Classic sector trailers.	rfid.cpp:1913	1
+Failed	rfid.cpp:1930	2
+Could not read block 7 (sector 1 trailer).	rfid.cpp:1930	1
+UID %s\nSector 1 trailer (block 7):\n%02X %02X %02X %02X %02X %02X %02X %02X\n%02X %02X %02X %02X %02X %02X %02X %02X\n\nAccess bytes [6..8]: %02X %02X %02X\nCondition bits C1..C3 (nibble-style): %u %u %u → code %u\n\n(Interpret with MFC access-bit tables for your sector.)	rfid.cpp:1944	1
+Block 7	rfid.cpp:1953	1
+Puts the PN532 into ISO14443A target mode and sends rapid replies toward an external reader.\n\nKeep antennas close to the reader coil.\n\nStop ends the session.	rfid.cpp:1958	1
+Preparing target mode...	rfid.cpp:1963	2
+Waiting for reader	rfid.cpp:1967	6
+JAM	rfid.cpp:1972	1
+Jam active	rfid.cpp:1974	4
+Flooding external reader	rfid.cpp:1974	1
+[+] Reader detected	rfid.cpp:1975	2
+Waiting for reader...	rfid.cpp:1991	4
+[+] Reader reconnected	rfid.cpp:1996	4
+Reader RF collision / flood	rfid.cpp:2007	1
+SAM reconfigured; reader mode restored.	rfid.cpp:2031	1
+Target mode: cycles payloads (FF / 00 / random) on each exchange.\nUse only on gear you own or are permitted to test.\n\nStop ends the session.	rfid.cpp:2036	1
+Disrupt active	rfid.cpp:2052	4
+FF / 00 / random payloads	rfid.cpp:2052	2
+SAM reconfigured.	rfid.cpp:2121	1
+Passive ISO14443A read.\n\nHold the tag flat on the coil. UID, tag type, and memory samples appear here after scan.	rfid.cpp:2126	1
+Listening — present ISO14443A tag	rfid.cpp:2135	1
+Sector 0 block 0 was not readable using default key A (FF FF FF FF FF FF).	rfid.cpp:2153	1
+User memory sample (pages 4–7, 4 bytes each):\nP4  %02X %02X %02X %02X\nP5  %02X %02X %02X %02X\nP6  %02X %02X %02X %02X\nP7  %02X %02X %02X %02X	rfid.cpp:2168	1
+Pages 4–7 could not all be read.	rfid.cpp:2176	1
+PN532 (version not cached)	rfid.cpp:2180	1
+Reader IC: %s\n\nUID (hex): %s\nUID length: %u bytes\nDetected type: %s\nType code (internal): %d\n	rfid.cpp:2183	1
+\n\nDESFire / ISO-DEP-style tag detected.\nThis tool only dumps UID here; full DESFire ops need other APDUs.	rfid.cpp:2200	1
+\n\nFamily could not be determined from quick probes.	rfid.cpp:2206	1
+Default keys (A/B) and zero.\nUID byte clone on Gen2 "magic" cards when detected.	rfid.cpp:2237	1
+Default keys (A/B) and zero. UID block may stay factory.	rfid.cpp:2239	1
+Two-tag flow: read source, confirm, then write a blank of the same type.\n\n%s\n\nStep 1/4: present the SOURCE tag on the coil.	rfid.cpp:2244	1
+Clone	rfid.cpp:2249	15
+Step 1/4 — Present SOURCE tag	rfid.cpp:2251	1
+Source tag detected	rfid.cpp:2261	1
+[+] Source 	rfid.cpp:2262	1
+Could not classify tag.\nNeed Classic, Ultralight, or NTAG.	rfid.cpp:2267	1
+Step 2/4 — Read source	rfid.cpp:2276	2
+Reading source Classic data blocks 0–47.	rfid.cpp:2277	1
+Classic — reading data blocks	rfid.cpp:2281	1
+Sector %u / 15	rfid.cpp:2282	2
+Reading sector %u of 15.	rfid.cpp:2285	1
+Reading source Ultralight / NTAG user pages.	rfid.cpp:2313	1
+Ultralight / NTAG — user pages	rfid.cpp:2317	1
+Reading page %u of %u.	rfid.cpp:2319	1
+Some blocks/pages did not read.\nCheck keys or tag damage.	rfid.cpp:2338	1
+Source data is stored in device memory.\n\nRemove the source tag from the coil, then tap Clone to present a blank tag of the same type.\n\nBack cancels without writing anything.	rfid.cpp:2343	1
+[+] Source copied (%s, %s).\n[*] Remove source — tap Clone.	rfid.cpp:2352	1
+Step 3/4 — Confirm clone	rfid.cpp:2355	1
+Step 4/4: present a blank tag of the same type as the source.\n\nWriting starts automatically after the blank tag is detected.	rfid.cpp:2361	1
+Step 4/4 — Present BLANK tag	rfid.cpp:2367	1
+Blank tag detected	rfid.cpp:2376	1
+[+] Blank 	rfid.cpp:2377	1
+Type mismatch	rfid.cpp:2382	1
+Blank must match source family.	rfid.cpp:2382	1
+Writing — Classic	rfid.cpp:2429	1
+Writing copied Classic blocks to blank tag.	rfid.cpp:2430	1
+Writing copied blocks	rfid.cpp:2434	1
+Writing sector %u of 15.	rfid.cpp:2436	1
+Clone aborted mid-write.	rfid.cpp:2441	2
+Writing — Ultralight / NTAG	rfid.cpp:2474	1
+Writing copied pages to blank tag.	rfid.cpp:2475	1
+Writing copied pages	rfid.cpp:2479	1
+Writing page %u of %u.	rfid.cpp:2481	1
+PN532	rfid.cpp:2503	2
+%s\n\nSource UID: %s\nBlank UID:    %s\nTag type:     %s\nReader IC:    %s\n\nApprox. write ops OK: %d\nGen2 magic UID path: %s	rfid.cpp:2506	1
+Clone finished.	rfid.cpp:2513	2
+Clone finished with some errors.	rfid.cpp:2513	2
+detected (UID block attempted)	rfid.cpp:2515	1
+not detected	rfid.cpp:2515	1
+%s\n\nSource UID: %s\nBlank UID:    %s\nTag type:     %s\nReader IC:    %s\n\nApprox. write ops OK: %d	rfid.cpp:2518	1
+Writes sector trailer blocks on MIFARE Classic (default key A).\nBad access bits can brick a tag.\n\nOnly use tags you own or are allowed to modify.\n\nPresent a Classic tag (~12 s window).	rfid.cpp:2533	1
+Classic tag — hold on coil (~12 s window)	rfid.cpp:2550	1
+Tag types as %s.\nDisrupt targets Classic trailers only.	rfid.cpp:2566	1
+Writing sector trailers	rfid.cpp:2572	1
+Rotating trailer write patterns.\n16 sector trailers targeted.	rfid.cpp:2573	1
+WRITE	rfid.cpp:2574	1
+Trailer block %u — sector %u	rfid.cpp:2578	1
+Rotating trailer pattern	rfid.cpp:2579	1
+Writing trailer block %u (sector %u).	rfid.cpp:2581	1
+Aborted mid-write.	rfid.cpp:2587	1
+Tag UID: %s\nReader IC: %s\n\nSector trailers touched: %d / 16\nKey A auth failures:    %d\n\n%s\n\nPatterns alternate FF / 00 / random on trailers.\nAccess bits may brick the tag.	rfid.cpp:2619	1
+At least one trailer write succeeded.	rfid.cpp:2627	1
+No trailer writes succeeded.	rfid.cpp:2627	1
+Finished	rfid.cpp:2629	1
+No writes	rfid.cpp:2629	1
+No free filename	subghz.cpp:113	1
+File not found	subghz.cpp:186	1
+Bad header	subghz.cpp:197	2
+Wrong file	subghz.cpp:198	2
+Size mismatch	subghz.cpp:199	2
+Index OOR	subghz.cpp:237	2
+No /subghz	subghz.cpp:249	1
+Open dir failed	subghz.cpp:251	3
+Open write failed	subghz.cpp:332	1
+Freq-	subghz.cpp:428	3
+Freq+	subghz.cpp:428	3
+Auto	subghz.cpp:432	1
+Sel	subghz.cpp:440	1
+Go	subghz.cpp:440	1
+Signal	subghz.cpp:474	2
+Remote	subghz.cpp:474	1
+KeyFob	subghz.cpp:474	1
+GateOpener	subghz.cpp:474	1
+DoorLock	subghz.cpp:474	1
+RFTest	subghz.cpp:475	1
+Control	subghz.cpp:475	1
+Switch	subghz.cpp:475	1
+Beacon	subghz.cpp:475	1
+%s @ %.2f MHz | RSSI %d	subghz.cpp:617	1
+SubGHz Detected	subghz.cpp:618	1
+DECODE	subghz.cpp:619	2
+Freq:	subghz.cpp:870	3
+Bit:	subghz.cpp:872	2
+RSSI:	subghz.cpp:874	1
+Ptc:	subghz.cpp:876	2
+%.2f MHz	subghz.cpp:922	4
+LOCK	subghz.cpp:925	1
+MAN 	subghz.cpp:927	1
+[!] Set a name for the saved profile.	subghz.cpp:968	1
+Storage full!	subghz.cpp:1124	1
+Insert SD / export fail	subghz.cpp:1127	1
+Profile saved!	subghz.cpp:1173	1
+Name: 	subghz.cpp:1175	1
+Profiles saved: 	subghz.cpp:1178	1
+Profile storage full!	subghz.cpp:1186	1
+No profiles found	subghz.cpp:1720	1
+Locate failed	subghz.cpp:1733	1
+SD card not inserted.	subghz.cpp:1989	1
+Sending 	subghz.cpp:2027	1
+Value: 	subghz.cpp:2031	1
+Mode:	subghz.cpp:2500	1
+Status:	subghz.cpp:2502	1
+Auto:%.1f	subghz.cpp:2545	1
+Cont	subghz.cpp:2549	1
+Noise	subghz.cpp:2549	1
+Jamming	subghz.cpp:2550	1
+Idle   	subghz.cpp:2550	1
+Freq	subghz.cpp:3085	2
+Bits	subghz.cpp:3089	1
+De Bruijn	subghz.cpp:3095	1
+Brute	subghz.cpp:3095	1
+Pulse	subghz.cpp:3099	1
+%u us	subghz.cpp:3100	1
+Proto	subghz.cpp:3102	1
+Running	subghz.cpp:3145	1
+Status	subghz.cpp:3156	1
+%lu/%lu %u%%	subghz.cpp:3169	1
+%lu / %lu  %u%%	subghz.cpp:3174	1
+Count	subghz.cpp:3182	1
+Sel focus   Prev/Next adjust	subghz.cpp:3210	1
+Go start/stop	subghz.cpp:3213	1
+Progress	subghz.cpp:3227	1
+%lu,%s,JAM,%d,%lu,%d\n	subghz.cpp:3803	1
+Monitor	subghz.cpp:4005	1
+Duty	subghz.cpp:4013	1
+JAMMING DETECTED	subghz.cpp:4037	1
+CLEAR	subghz.cpp:4037	1
+%s MHz	subghz.cpp:4059	1
+%d/%d dBm	subghz.cpp:4066	1
+%d%% E:%lu	subghz.cpp:4073	1
+Reset	subghz.cpp:4212	1
+SAVE	utils.cpp:216	1
+statusBar	utils.cpp:759	1
+Active	utils.cpp:1329	1
+Baud	utils.cpp:1329	1
+ Serial Terminal - 	utils.cpp:1345	4
+ baud 	utils.cpp:1345	4
+ Serial Terminal Active 	utils.cpp:1356	2
+Brightness	utils.cpp:1606	1
+Theme	utils.cpp:1606	1
+Accent	utils.cpp:1606	1
+NeoPixel	utils.cpp:1606	1
+Auto Scan	utils.cpp:1606	1
+[Dark]	utils.cpp:1718	2
+Light	utils.cpp:1719	2
+[Light]	utils.cpp:1727	2
+Dark	utils.cpp:1742	1
+Save FAILED	utils.cpp:2057	2
+No changes	utils.cpp:2060	1
+Not a directory	utils.cpp:2491	2
+Items: 	utils.cpp:2570	1
+DIR	utils.cpp:2611	1
+Empty folder	utils.cpp:2666	1
+File info	utils.cpp:2756	1
+No selection	utils.cpp:2778	1
+Folder	utils.cpp:2796	1
+File	utils.cpp:2796	1
+Confirm delete	utils.cpp:2820	1
+Delete selected item?	utils.cpp:2841	1
+Nothing selected	utils.cpp:2855	1
+Cannot delete ..	utils.cpp:2858	1
+Delete failed	utils.cpp:2870	1
+Touch the target	utils.cpp:3109	1
+Calibration Saved	utils.cpp:3136	1
+Ch:	wifi.cpp:498	2
+Packet:	wifi.cpp:502	1
+Please Wait	wifi.cpp:733	1
+802.11 monitor - standby	wifi.cpp:737	1
+Initializing [do not exit]	wifi.cpp:739	1
+PrettyFlyForAWiFi	wifi.cpp:927	1
+Panic!_At_the_WiFi	wifi.cpp:929	1
+HideYoKidsHideYoWiFi	wifi.cpp:929	1
+DropItLikeItsHotspot	wifi.cpp:930	1
+Loading...	wifi.cpp:930	2
+Why_Tho?	wifi.cpp:930	1
+TheLANBeforeTime	wifi.cpp:932	1
+IPFreely	wifi.cpp:932	1
+NoInternetHere	wifi.cpp:932	1
+LookMaNoCables	wifi.cpp:933	1
+Router?IHardlyKnewHer	wifi.cpp:933	1
+ShutUpAndConnect	wifi.cpp:933	1
+OopsAllSSID	wifi.cpp:934	1
+ItsOver9000	wifi.cpp:934	1
+Bob's_Wifi_Burgers	wifi.cpp:934	1
+[!] Press [UP] to start	wifi.cpp:979	1
+Flood	wifi.cpp:986	1
+Enabled 	wifi.cpp:1008	1
+Disabled	wifi.cpp:1008	1
+[!] Preparing	wifi.cpp:1096	1
+[*] Configuring channel to (	wifi.cpp:1109	1
+[!] SSID list ready	wifi.cpp:1118	1
+[!] Cycling all SSIDs	wifi.cpp:1121	1
+[*] Starting broadcast	wifi.cpp:1124	1
+[!!] Random flood mode	wifi.cpp:1183	1
+[!!] Press [Select] to exit	wifi.cpp:1188	1
+[!] Scanning Stopped	wifi.cpp:1614	3
+[!] Press [Select] to Exit	wifi.cpp:1615	2
+[!] Deauth Attack on: 	wifi.cpp:1656	1
+ | CH: 	wifi.cpp:1673	1
+ | RSSI: 	wifi.cpp:1674	1
+[*] Checking for Suspicious Networks	wifi.cpp:1682	1
+[!] Hidden SSID Detected!	wifi.cpp:1701	1
+[!] Evil Twin: 	wifi.cpp:1704	1
+[!] Non-Standard Channel: 	wifi.cpp:1707	1
+[!!!] HIGH DEAUTH ATTACK on 	wifi.cpp:1711	1
+ attacks)	wifi.cpp:1711	1
+[*] Scanning WiFi networks	wifi.cpp:1741	1
+Scanning WiFi	wifi.cpp:1831	1
+[*] Starting deauth monitor	wifi.cpp:1951	1
+bgWifiScan	wifi.cpp:2086	1
+WPA2	wifi.cpp:2235	9
+%02d: %-15s %3d dBm Ch%2d %s	wifi.cpp:2236	6
+No networks found.	wifi.cpp:2263	6
+Networks:	wifi.cpp:2285	4
+WPA	wifi.cpp:2415	3
+WPA/WPA2	wifi.cpp:2417	1
+WPA2-Ent	wifi.cpp:2418	1
+SSID: 	wifi.cpp:2428	1
+(Hidden)	wifi.cpp:2428	1
+BSSID: 	wifi.cpp:2432	1
+Signal: 	wifi.cpp:2440	1
+Channel: 	wifi.cpp:2444	2
+Encryption: 	wifi.cpp:2448	1
+Est. Distance: 	wifi.cpp:2452	1
+FreeWiFi	wifi.cpp:2830	2
+millis,remote_ip,ssid,username,password\r\n	wifi.cpp:2994	1
+index,ssid,username,password\r\n	wifi.cpp:3030	1
+Android /generate_204 requested	wifi.cpp:3110	1
+Location	wifi.cpp:3111	3
+text/plain	wifi.cpp:3112	6
+iOS /hotspot-detect.html requested	wifi.cpp:3117	1
+text/html	wifi.cpp:3118	9
+iOS /captive.apple.com requested	wifi.cpp:3123	1
+Windows /ncsi.txt requested	wifi.cpp:3129	1
+Microsoft NCSI	wifi.cpp:3130	1
+Windows /connecttest.txt requested	wifi.cpp:3135	1
+Microsoft Connect Test	wifi.cpp:3136	1
+Login page (/login.html) requested	wifi.cpp:3141	1
+Root (/) requested	wifi.cpp:3147	1
+Clone Access Point	wifi.cpp:3278	1
+Found %d network%s	wifi.cpp:3281	1
+Tap row or Pick to clone	wifi.cpp:3290	1
+Scanning...	wifi.cpp:3372	1
+Looking for nearby APs	wifi.cpp:3372	1
+No networks found	wifi.cpp:3377	1
+Press Scan to retry or Back to cancel	wifi.cpp:3377	1
+Pick	wifi.cpp:3476	3
+[!] Set the SSID that your AP will use	wifi.cpp:3658	1
+to host the captive portal. ^ caps, # sym	wifi.cpp:3659	1
+SSID cannot be empty!	wifi.cpp:3670	2
+Current SSID:	wifi.cpp:3687	1
+Status: Active	wifi.cpp:3692	1
+Status: Inactive	wifi.cpp:3692	1
+Evil Twin: %u pkts	wifi.cpp:3695	1
+Credentials List:	wifi.cpp:3706	1
+User	wifi.cpp:3709	1
+Pass	wifi.cpp:3711	1
+SSID	wifi.cpp:3713	2
+No credentials	wifi.cpp:3724	1
+Export	wifi.cpp:3765	2
+Access Point stopped	wifi.cpp:3783	1
+DNS server stopped	wifi.cpp:3787	1
+Web server stopped	wifi.cpp:3791	1
+Attack already inactive	wifi.cpp:3799	1
+Access Point started	wifi.cpp:3811	1
+DNS server started	wifi.cpp:3816	1
+Web server started	wifi.cpp:3821	1
+Attack already active	wifi.cpp:3827	1
+Exported 	wifi.cpp:3872	2
+Export failed: SD not ready	wifi.cpp:3874	2
+Creds	wifi.cpp:4040	1
+Target: %s	wifi.cpp:4477	2
+BSSID: %02X:%02X:%02X:%02X:%02X:%02X	wifi.cpp:4481	2
+WPA-PSK	wifi.cpp:4490	2
+WPA2-PSK	wifi.cpp:4491	2
+WPA/WPA2-PSK	wifi.cpp:4492	2
+Auth: %s	wifi.cpp:4495	2
+Status: Running	wifi.cpp:4501	2
+Status: Stopped	wifi.cpp:4501	4
+Packets: %u	wifi.cpp:4503	2
+Success: %.2f%%	wifi.cpp:4509	2
+Heap: %u	wifi.cpp:4513	2
+Initializing...	wifi.cpp:4770	3
+Force	wifi.cpp:5636	3
+Listen	wifi.cpp:5637	1
+Reveal	wifi.cpp:5639	1
+%02d: %-14s %3d Ch%2d %s	wifi.cpp:5947	2
+Finding hidden SSIDs.	wifi.cpp:5972	1
+No hidden SSIDs found.	wifi.cpp:5982	1
+Hidden SSIDs:	wifi.cpp:6025	1
+Status: Forcing reveal	wifi.cpp:6075	2
+Status: Listening	wifi.cpp:6077	2
+Force: deauth clients so they	wifi.cpp:6085	2
+reassociate and leak SSID.	wifi.cpp:6086	2
+Force kicks clients to elicit	wifi.cpp:6088	2
+assoc/probe frames with SSID.	wifi.cpp:6089	2
+Deauth TX: %u	wifi.cpp:6094	2
+Mgmt RX: %u  SSID IE: %u	wifi.cpp:6100	2
+%d / %d recovered	wifi.cpp:6121	2
+(waiting for rejoin...)	wifi.cpp:6125	2
+Target: All hidden APs	wifi.cpp:6152	1
+Target: %02X:%02X:%02X:%02X:%02X:%02X	wifi.cpp:6154	1
+Channel: %u   RSSI: %d	wifi.cpp:6162	1
+Hidden APs: %d	wifi.cpp:6164	1
+Revealed SSID:	wifi.cpp:6183	1
+WPA*	wifi.cpp:6758	2
+ENT	wifi.cpp:6759	2
+WPA3	wifi.cpp:6760	2
+WPA3*	wifi.cpp:6761	2
+Looking for WPS APs.	wifi.cpp:6821	1
+No WPS networks found.	wifi.cpp:6839	1
+WPS Networks:	wifi.cpp:6880	1
+Join	wifi.cpp:7213	2
+%d  Ch%u  %s	wifi.cpp:7353	1
+No hosts found.	wifi.cpp:7421	1
+Join Network:	wifi.cpp:7488	1
+ARP Hosts:	wifi.cpp:7490	1
+Looking for networks.	wifi.cpp:7502	1
+[!] WiFi password	wifi.cpp:7542	1
+Required to join AP for ARP scan	wifi.cpp:7543	1
+Password required!	wifi.cpp:7554	1
+Connecting.	wifi.cpp:7572	1
+Not connected.	wifi.cpp:7637	1
+Join a network first.	wifi.cpp:7637	1
+ARP Scanning.	wifi.cpp:7644	1
+Probing local subnet.	wifi.cpp:7644	1
+Found %-3d hosts   	wifi.cpp:7655	1
+ARP failed.	wifi.cpp:7666	1
+No network interface.	wifi.cpp:7666	1
+Join failed.	wifi.cpp:7798	1
+Check password / signal.	wifi.cpp:7798	1
+TestKarma	wifi.cpp:8056	2
+HomeWiFi	wifi.cpp:8056	1
+SSIDS	wifi.cpp:8168	1
+TX/S	wifi.cpp:8168	1
+CLIENTS	wifi.cpp:8168	1
+Add	wifi.cpp:8349	1
+[+] learn %s	wifi.cpp:8452	1
+[!] cred %s / %s	wifi.cpp:8613	1
+[*] Portal ready	wifi.cpp:8650	1
+[*] AP -> %s	wifi.cpp:8682	1
+Karma	wifi.cpp:8834	3
+Waiting for probes...	wifi.cpp:8836	1
+AP: %s	wifi.cpp:8841	1
+Listening for probes...	wifi.cpp:8845	1
+Ready - press Start	wifi.cpp:8848	1
+No SSIDs - Start or Add	wifi.cpp:8851	1
+Top: %s	wifi.cpp:8864	1
+Top: waiting...	wifi.cpp:8868	1
+Add = seed a test SSID	wifi.cpp:8870	1
+[*] Cleared learned SSIDs	wifi.cpp:8926	1
+[+] LIVE - answering probes	wifi.cpp:8982	1
+[*] Waiting for probes...	wifi.cpp:8986	1
+[!] Seed SSID for Karma	wifi.cpp:8999	1
+Learned list + beacons (Shuffle ok)	wifi.cpp:9000	1
+[+] seeded %s	wifi.cpp:9026	1
+[*] Press Start to beacon/answer	wifi.cpp:9032	1
+[*] Add cancelled	wifi.cpp:9037	1
+[*] Answers probe SSIDs	wifi.cpp:9186	1
+[*] Start, or Add to seed	wifi.cpp:9187	1
+[!] Client joined	wifi.cpp:9224	1
+[*] Client left	wifi.cpp:9226	1
+SD Update	wifi.cpp:9859	2
+Web OTA	wifi.cpp:9860	1
+Insert SD card with	wifi.cpp:9913	1
+firmware.bin in root	wifi.cpp:9915	1
+Touch Start to update	wifi.cpp:9917	1
+Starting SD Update...	wifi.cpp:9958	7
+Initializing SD...	wifi.cpp:9988	1
+X SD init failed!	wifi.cpp:9994	1
+Touch to retry or Back	wifi.cpp:9996	9
+SD card OK	wifi.cpp:10014	1
+X Firmware not found!	wifi.cpp:10019	1
+X File open failed!	wifi.cpp:10042	1
+Size: %u bytes\n	wifi.cpp:10064	1
+X Update init failed!	wifi.cpp:10068	1
+Updating...	wifi.cpp:10089	1
+X Update failed!	wifi.cpp:10094	1
+Update OK!	wifi.cpp:10115	2
+Rebooting...	wifi.cpp:10119	2
+X Finalize failed!	wifi.cpp:10125	1
+Touch to retry	wifi.cpp:10167	1
+[!] Enter the Wi-Fi password for the	wifi.cpp:10350	1
+selected network. ^ caps, # sym	wifi.cpp:10351	1
+Password cannot be empty!	wifi.cpp:10362	1
+Starting Web OTA...	wifi.cpp:10403	1
+Connecting Wi-Fi	wifi.cpp:10408	1
+X Wi-Fi failed!	wifi.cpp:10442	1
+Wi-Fi OK	wifi.cpp:10458	1
+IP: 	wifi.cpp:10461	1
+User: admin	wifi.cpp:10466	1
+Pass: admin	wifi.cpp:10468	1
+X mDNS failed!	wifi.cpp:10473	1
+mDNS OK	wifi.cpp:10489	1
+Web server ready!	wifi.cpp:10492	1
+Access via browser	wifi.cpp:10494	1
+Connection	wifi.cpp:10497	3
+FAIL	wifi.cpp:10507	1
+X Update Failed!	wifi.cpp:10523	1
+Web OTA Started...	wifi.cpp:10545	1
+Progress: %d%%	wifi.cpp:10561	1

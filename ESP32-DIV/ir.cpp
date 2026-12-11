@@ -315,7 +315,8 @@ static void irEnsurePlotLayout() {
   s_irPlot.valid = s_irPlot.plotWidth >= 32 && s_irPlot.plotHeight >= 10;
 }
 
-static String irFitStatusText(const String& text) {
+static String irFitStatusText(const String& text_) {
+  const String text = i18n::tr(text_.c_str()); // zh-CN
   const int maxWidth = tft.width() - 16;
   tft.setTextSize(1);
   if (tft.textWidth(text) <= maxWidth) {
@@ -2131,7 +2132,8 @@ static String shortStatusLine(const String& s, int maxLen = 32) {
   return s.substring(0, maxLen);
 }
 
-static String truncateWithEllipsis(const String& s, int maxPx) {
+static String truncateWithEllipsis(const String& s_, int maxPx) {
+  const String s = i18n::tr(s_.c_str()); // zh-CN
   if (maxPx <= 0 || s.length() == 0) return s;
   if ((int)tft.textWidth(s, 1) <= maxPx) return s;
   const int ellW = tft.textWidth("...", 1);

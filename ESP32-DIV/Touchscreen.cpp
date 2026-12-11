@@ -2,7 +2,8 @@
 #include "Touchscreen.h"
 #include <TFT_eSPI.h>
 
-extern TFT_eSPI tft;
+#include "src/zh_cn/TftCn.h"  // zh-CN: localised TFT_eSPI
+extern TftCn tft;
 
 #if defined(BOARD_CYD) || defined(BOARD_ESP32_DIV_V1)
 // Dedicated VSPI bus for XPT2046 — must not share HSPI with TFT_eSPI on classic ESP32.

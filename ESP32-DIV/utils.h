@@ -15,7 +15,8 @@
 #endif
 #define TFT_GREEN GREEN
 
-extern TFT_eSPI tft;
+#include "src/zh_cn/TftCn.h"  // zh-CN: localised TFT_eSPI
+extern TftCn tft;
 
 // Obfuscated-string helpers (XOR decode, then print).
 void tftPrintObf(const uint8_t* data, size_t len, uint8_t key = k0());

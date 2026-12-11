@@ -15,7 +15,8 @@ extern PCF8574 pcf;
 
 extern bool feature_exit_requested;
 
-extern TFT_eSPI tft;
+#include "src/zh_cn/TftCn.h"  // zh-CN: localised TFT_eSPI
+extern TftCn tft;
 
 #ifdef TFT_BLACK
 #undef TFT_BLACK
@@ -163,7 +164,8 @@ static void clampSel() {
   int last = (int)items.size() - 1; if (last < 0) last = 0;
   if (sel > last) sel = last; if (sel < 0) sel = 0;
 }
-static String fitText(const String& s, int pixWidth, int font = 2) {
+static String fitText(const String& s_, int pixWidth, int font = 2) {
+  const String s = i18n::tr(s_.c_str()); // zh-CN
   String out = s;
   while (tft.textWidth(out, font) > pixWidth && out.length() > 1) {
     out.remove(out.length() - 1);

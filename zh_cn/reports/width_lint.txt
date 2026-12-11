@@ -1,0 +1,86 @@
+WIDE font1: 42px > 36px  SubGHz -> Sub-GHz
+WIDE font2: 51px > 45px  SubGHz -> Sub-GHz
+WIDE font2: 24px > 23px  Exit -> 退出
+WIDE font2: 24px > 22px  List -> 列表
+WIDE font2: 36px > 33px  Done! -> 完成！
+WIDE font2: 24px > 22px  Idle -> 空闲
+WIDE font2: 24px > 23px  Bits -> 位数
+WIDE font2: 27px > 26px  Bits: -> 位数:
+WIDE font1: 32px > 30px  SD OK -> SD正常
+WIDE font2: 40px > 38px  SD OK -> SD正常
+WIDE font2: 24px > 23px  File -> 文件
+WIDE font1: 26px > 24px  Adv: -> 广播:
+WIDE font2: 27px > 26px  Adv: -> 广播:
+WIDE font1: 98px > 96px  1 suspect nearby -> 附近有 1 个可疑设备
+WIDE font2: 116px > 106px  1 suspect nearby -> 附近有 1 个可疑设备
+WIDE font1: 26px > 24px  + ch -> +信道
+WIDE font2: 30px > 26px  + ch -> +信道
+WIDE font2: 151px > 149px      Arm, then Prev/Next ->     先待命，再用上/下一个
+WIDE font1: 26px > 24px   hop ->  跳频
+WIDE font2: 30px > 28px   hop ->  跳频
+WIDE font2: 68px > 66px  [>] Play ch -> [>] 播放信道
+WIDE font1: 50px > 48px   | Dev:  ->  | 设备: 
+WIDE font2: 48px > 47px   | Dev:  ->  | 设备: 
+WIDE font1: 38px > 36px   Sus:  ->  可疑: 
+WIDE font2: 39px > 36px   Sus:  ->  可疑: 
+WIDE font2: 98px > 97px  ESP32S3 Ducky -> ESP32S3 橡皮鸭
+WIDE font2: 27px > 26px  File: -> 文件:
+WIDE font1: 38px > 36px  SD: OK -> SD:正常
+WIDE font2: 43px > 41px  SD: OK -> SD:正常
+WIDE font2: 65px > 64px  BLE Ducky -> BLE 橡皮鸭
+WIDE font1: 38px > 36px  FIX 3D -> 3D 定位
+WIDE font2: 46px > 42px  FIX 3D -> 3D 定位
+WIDE font1: 38px > 36px  FIX 2D -> 2D 定位
+WIDE font2: 46px > 42px  FIX 2D -> 2D 定位
+WIDE font1: 56px > 54px  WiGLE cfg -> WiGLE 配置
+WIDE font2: 67px > 63px  WiGLE cfg -> WiGLE 配置
+WIDE font1: 54px > 48px  GPS: fix -> GPS:已定位
+WIDE font2: 63px > 49px  GPS: fix -> GPS:已定位
+WIDE font2: 100px > 99px  WiGLE cfg: back -> WiGLE 配置: 返回
+WIDE font1: 98px > 96px  WiGLE cfg: saved -> WiGLE 配置: 已保存
+WIDE font2: 112px > 107px  WiGLE cfg: saved -> WiGLE 配置: 已保存
+WIDE font1: 56px > 54px  BG log ON -> 后台日志 开
+WIDE font2: 66px > 63px  BG log ON -> 后台日志 开
+WIDE font1: 26px > 24px  Rep- -> 重复-
+WIDE font2: 30px > 28px  Rep- -> 重复-
+WIDE font1: 26px > 24px  Rep+ -> 重复+
+WIDE font2: 30px > 28px  Rep+ -> 重复+
+WIDE font1: 44px > 42px   kHz IR ->  kHz红外
+WIDE font2: 51px > 45px   kHz IR ->  kHz红外
+WIDE font1: 44px > 42px  Key: -- -> 键值: --
+WIDE font2: 45px > 43px  Key: -- -> 键值: --
+WIDE font1: 44px > 42px  Raw: -- -> 原始: --
+WIDE font2: 45px > 44px  Raw: -- -> 原始: --
+WIDE font1: 32px > 30px  Key:  -> 键值: 
+WIDE font2: 33px > 31px  Key:  -> 键值: 
+WIDE font1: 32px > 30px  Raw:  -> 原始: 
+WIDE font2: 33px > 32px  Raw:  -> 原始: 
+WIDE font1: 62px > 60px  Bad rawLen -> rawLen 错误
+WIDE font2: 72px > 70px  Bad rawLen -> rawLen 错误
+WIDE font1: 26px > 24px  kHz: -> 频率:
+WIDE font2: 27px > 24px  kHz: -> 频率:
+WIDE font1: 26px > 24px  SRC: -> 来源:
+WIDE font2: 54px > 51px  GI Cable -> GI 有线盒
+WIDE font1: 26px > 24px  Idx: -> 序号:
+WIDE font2: 27px > 20px  Idx: -> 序号:
+WIDE font1: 26px > 24px  Src: -> 来源:
+WIDE font2: 27px > 24px  Src: -> 来源:
+WIDE font2: 24px > 23px  Fail -> 失败
+WIDE font1: 68px > 66px  Classic tag -> Classic 标签
+WIDE font2: 72px > 67px  Classic tag -> Classic 标签
+WIDE font1: 40px > 36px  RFTest -> 射频测试
+WIDE font2: 48px > 42px  RFTest -> 射频测试
+WIDE font1: 26px > 24px  Ptc: -> 协议:
+WIDE font2: 27px > 23px  Ptc: -> 协议:
+WIDE font1: 26px > 24px  MAN  -> 手动 
+WIDE font2: 42px > 40px  Idle    -> 空闲   
+WIDE font2: 88px > 84px  Go start/stop -> 开始: 启动/停止
+WIDE font2: 123px > 122px  [!] Cycling all SSIDs -> [!] 循环发送所有 SSID
+WIDE font2: 94px > 85px  [*] Client left -> [*] 客户端已离开
+WIDE font1: 44px > 42px  Web OTA -> 网页 OTA
+WIDE font2: 108px > 100px  X SD init failed! -> X SD 初始化失败！
+WIDE font2: 264px > 248px  line3 AUTO or - uses saved Wi‑Fi only. -> 第3行写 AUTO 或 - 表示仅用已保存的 Wi‑Fi。
+WIDE font1: 26px > 24px  Raw: -> 原始:
+WIDE font2: 27px > 26px  Raw: -> 原始:
+
+exact=969 patterns=73 failures=0 wider_than_english=84

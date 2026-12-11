@@ -1327,7 +1327,7 @@ static constexpr int kWardUiRadius = 3;
 static constexpr int kWardInnerPad = 5;
 
 static String wardFitTextWidth(const char* text, int maxW) {
-  String t = text ? text : "";
+  String t = i18n::tr(text ? text : ""); // zh-CN
   if (maxW <= 0) {
     return t;
   }
@@ -1541,7 +1541,7 @@ static WardNavEvt wardPollNavButtons(WardPage page) {
 
 static void wardPrintWrappedPageBg(int x, int y, int maxWidth, const char* text, int lineStepPx,
                                    uint16_t fg, uint16_t bg, int firstLine, int maxLines) {
-  String message = text ? text : "";
+  String message = i18n::tr(text ? text : ""); // zh-CN
   int lineNo = 0;
   int drawn = 0;
   while (message.length() > 0 && drawn < maxLines) {

@@ -408,7 +408,7 @@ static const char* spooferAdvLabel(int type) {
 }
 
 static String spooferFitText(const char* text, int maxWidth) {
-  String out = text;
+  String out = i18n::tr(text); // zh-CN
   tft.setTextSize(1);
   if (tft.textWidth(out) <= maxWidth) {
     return out;
@@ -4666,7 +4666,8 @@ static String scannerChannelBandLine(int ch) {
   return "Ch " + String(ch) + "  " + scannerBandHint(ch);
 }
 
-static String scannerFitStatusText(const String& text) {
+static String scannerFitStatusText(const String& text_) {
+  const String text = i18n::tr(text_.c_str()); // zh-CN
   const int maxWidth = tft.width() - 16;
   tft.setTextSize(1);
   if (tft.textWidth(text) <= maxWidth) {

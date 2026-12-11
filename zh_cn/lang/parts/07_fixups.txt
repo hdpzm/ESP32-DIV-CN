@@ -1,0 +1,34 @@
+# pieces of multi-literal strings (merged by the compiler; composed automatically by gen_i18n.py)
+%sOpen Serial Monitor for full hex. => %s完整十六进制请见串口监视。
+Puts the PN532 into ISO14443A target mode and sends rapid replies toward  => 将 PN532 置于 ISO14443A 目标模式，并向
+an external reader.\n\nKeep antennas close to the reader coil.\n\n => 外部读卡器快速应答。\n\n请让天线靠近读卡器线圈。\n\n
+Hold the tag flat on the coil. UID, tag type, and memory samples appear here after scan. => 请将标签平放在线圈上。扫描后将在此显示 UID、标签类型和存储样本。
+Default keys (A/B) and zero.\nUID byte clone on Gen2 "magic" cards when detected. => 默认密钥(A/B)与全零。\n检测到 Gen2“魔术卡”时克隆 UID 字节。
+Default keys (A/B) and zero. UID block may stay factory. => 默认密钥(A/B)与全零。UID 块可能保持出厂值。
+Two-tag flow: read source, confirm, then write a blank of the same type.\n\n%s\n\n => 双标签流程: 读取源标签、确认、再写入同类型空白标签。\n\n%s\n\n
+Step 1/4: present the SOURCE tag on the coil. => 步骤 1/4: 请将源标签放在线圈上。
+Source data is stored in device memory.\n\n => 源数据已保存在设备内存中。\n\n
+Remove the source tag from the coil, then tap Clone to present a blank tag  => 请取下源标签，然后点击“克隆”放置同类型
+of the same type.\n\n => 的空白标签。\n\n
+Back cancels without writing anything. => 返回将取消且不写入任何内容。
+[+] Source copied (%s, %s).\n[*] Remove source — tap Clone. => [+] 源已复制 (%s, %s)。\n[*] 请取下源标签 — 点击克隆。
+Step 4/4: present a blank tag of the same type as the source.\n\n => 步骤 4/4: 请放置与源标签同类型的空白标签。\n\n
+Writing starts automatically after the blank tag is detected. => 检测到空白标签后将自动开始写入。
+Writes sector trailer blocks on MIFARE Classic (default key A).\n => 向 MIFARE Classic 写入扇区尾块(默认密钥A)。\n
+Bad access bits can brick a tag.\n\n => 错误的访问位可能使标签报废。\n\n
+Only use tags you own or are allowed to modify.\n\n => 仅使用你拥有或获准修改的标签。\n\n
+SD:/config/wigle.txt — line1: WiGLE API name, line2: token. If this ESP32 already  => SD:/config/wigle.txt — 第1行: WiGLE API 名称，第2行: 令牌。若此 ESP32 已
+joined Wi‑Fi once, stop at line 2. Else add line3=SSID line4=password. Optional  => 连过 Wi‑Fi，写到第2行即可；否则添加 第3行=SSID 第4行=密码。可选
+line3 AUTO or - uses saved Wi‑Fi only. => 第3行写 AUTO 或 - 表示仅用已保存的 Wi‑Fi。
+WiFi failed. Connect this device to Wi‑Fi once in another tool,  => WiFi 失败。请先用其他工具让本设备连一次 Wi‑Fi，
+or add SSID + password on lines 3–4 of wigle.txt. => 或在 wigle.txt 第3–4行添加 SSID 和密码。
+WiGLE => WiGLE
+SSID:  => SSID: 
+BSSID:  => BSSID: 
+BSSID: %02X:%02X:%02X:%02X:%02X:%02X => BSSID: %02X:%02X:%02X:%02X:%02X:%02X
+AP: %s => AP: %s
+Raw: => 原始:
+SD:  => SD: 
+ | RSSI:  =>  | RSSI: 
+Scan ch%u p%02X => 扫描 信道%u p%02X
+RSSI: => RSSI:
