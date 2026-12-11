@@ -64,6 +64,7 @@ static const char* parseSpec(const char* p, char* conv) {
   return q + 1;
 }
 
+static const int kMaxCaps = 24;   // hex dumps in RFID texts have up to 16 placeholders
 struct Cap { const char* p; size_t n; };
 
 // Match runtime string s against English pattern pat. Fills caps. false if no match.
@@ -75,7 +76,7 @@ static bool patMatch(const char* pat, const char* s, Cap* caps, int& ncap) {
       const char* after = parseSpec(pat, &conv);
       if (!after) return false;
       if (conv == '%') { if (*s != '%') return false; s++; pat = after; continue; }
-      if (ncap >= 8) return false;
+      if (ncap >= kMaxCaps) return false;
       if (conv == 'c') { if (!*s) return false; caps[ncap++] = {s, 1}; s++; pat = after; continue; }
       // literal text that follows the spec ("%%" collapses to '%')
       char lit[48]; size_t ll = 0; const char* q = after;
@@ -143,7 +144,7 @@ const char* translate(const char* s) {
 
   // printf style patterns
   if (zhdata::kPatCount) {
-    Cap caps[8]; int nc;
+    Cap caps[kMaxCaps]; int nc;
     for (uint16_t i = 0; i < zhdata::kPatCount; i++) {
       const char* pat = zhdata::kPool + zhdata::kPatEn[i];
       if (*pat != '%' && *pat != *s) continue;
