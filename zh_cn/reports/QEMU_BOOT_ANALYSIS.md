@@ -1,6 +1,6 @@
 # QEMU 完整固件启动失败 — 根因分析
 
-日期：2026-12-11　分支：`zh-cn-v1.7.2`　分析基线：`a115eb8`（固件源码与 `f35f934` 相同）
+日期：2026-12-11　分支：`zh-cn-v1.7.2`　分析基线：`a115eb8`（固件源码与 `f35f934` 相同）；**第 2 项的修复已并入发布固件，见第 3 节**
 工具：Espressif QEMU **`esp_develop_9.2.2_20260417`**（Linux x86_64，与上一轮报告使用的是同一版本），`-machine esp32s3`，
 `xtensa-esp32s3-elf-gdb`，Arduino-ESP32 2.0.10 / IDF 4.4.5 源码对照。**未连接真机。**
 
@@ -12,7 +12,7 @@
 | # | 现象 | 直接原因 | 性质 | 对汉化固件的影响 |
 |---|---|---|---|---|
 | 1 | `assert … startup.c:328`，`entry 0x403c98d4` 之后立刻重启（官方 `0x42097c86`、汉化 `0x42099626`） | 应用启动第一步 `esp_flash_init_default_chip()` 返回 `0x108`：固件按 **QIO** 配置要把 Flash 的 QE 位写成 1，QEMU 4 MB 镜像对应的 **GD25Q32 模型不处理 `WRSR2(0x31)`/`RDSR2(0x35)`**，回读不一致 | **模拟器缺陷（Flash 型号选择）**，非固件问题 | 无。把镜像补到 16 MB（QEMU 改用 ISSI IS25LP128，QE 位有模拟）即越过 |
-| 2 | `Guru Meditation … Coprocessor exception`，PC 在 `readBatteryVoltage()`（官方 `0x42039b68`、汉化 `0x4203a394`） | 全局变量 `float currentBatteryVoltage = readBatteryVoltage();`（`ESP32-DIV.ino:825`，**官方 v1.7.0/v1.7.2 就有**）在 **C++ 全局构造阶段**使用 FPU；此时 FreeRTOS 调度器未启动，QEMU 里 `CPENABLE=0`，IDF 对“线程外的协处理器异常”直接 panic | **上游固件的写法 + 模拟器的复位状态**；真机行为**未验证** | 无新增风险（官方同样触发）。见下文“真机是否受影响” |
+| 2 | `Guru Meditation … Coprocessor exception`，PC 在 `readBatteryVoltage()`（官方 `0x42039b68`、汉化 `0x4203a394`） | 全局变量 `float currentBatteryVoltage = readBatteryVoltage();`（`ESP32-DIV.ino:825`，**官方 v1.7.0/v1.7.2 就有**）在 **C++ 全局构造阶段**使用 FPU；此时 FreeRTOS 调度器未启动，QEMU 里 `CPENABLE=0`，IDF 对“线程外的协处理器异常”直接 panic | **上游固件的写法 + 模拟器的复位状态**；真机行为**未验证** | 官方同样触发。**已按要求在发布固件中修复**（把浮点/ADC 调用移出静态初始化），见第 3 节 |
 | 3 | `Core 1 panic'ed (IntegerDivideByZero)`，调用链 `ledc_get_freq` | `ledcSetup()` 配置背光 PWM 后读回分频寄存器；**QEMU 没有 LEDC 模型**，寄存器写入读回恒为 0 → 除零 | **模拟器缺陷（缺外设）** | 无 |
 | 4 | `assert … bt.c:1294 (select_src_ret && set_div_ret)`，在 `NimBLEDevice::init → esp_bt_controller_init` | 蓝牙控制器的低功耗时钟选择访问 BT/调制解调器硬件，QEMU 不模拟 | **模拟器缺陷（无蓝牙控制器）** | 无 |
 
@@ -45,13 +45,15 @@
 - `EXCCAUSE=4` 是 IDF 自己写入的 `PANIC_RSN_COPROCEXCEPTION`：`xtensa_vectors.S:_xt_coproc_exc` 在 `XT_RTOS_CP_STATE` 返回 0（调度器未运行，`port_xSchedulerRunning==0`）时走 `.L_xt_coproc_invalid`：“Co-processor exception occurred outside a thread (not supported)”。Arduino 的 SDK 配置没有 `CONFIG_FREERTOS_FPU_IN_ISR`。
 - `CPENABLE` 在 QEMU 里自 bootloader 入口、应用入口到 `do_global_ctors` 全程为 0，固件 ELF 中只有协处理器异常处理与上下文切换代码写 `CPENABLE`，启动路径没有人开启它。
 - **对照实验 A（只改测试手段）：** 在 bootloader 入口用 gdb 预置 `CPENABLE=1`，官方镜像与汉化镜像都越过全局构造，打印出固件自己的 `[boot] start`。
-- **对照实验 B（改固件，仅诊断，不发布）：** 把该全局变量改成 `= 0.0f` 并在 `setup()` 开头赋值，**不预置 CPENABLE**，协处理器异常消失，固件进入 `setup()` 并打印横幅（日志 `qemu_logs/06_…`）。证明该异常的**唯一**触发点就是这个静态初始化。该改动保存为 `patches/optional-0002-no-fpu-in-static-init.patch`，**未并入发布固件**。
+- **对照实验 B（改固件）：** 把该全局变量改成 `= 0.0f` 并在 `setup()` 开头赋值，**不预置 CPENABLE**，协处理器异常消失，固件进入 `setup()` 并打印横幅。证明该异常的**唯一**触发点就是这个静态初始化。
+- **已并入发布固件（按要求）：** `ESP32-DIV.ino` 的 `currentBatteryVoltage` 现为 `= 0.0f`，`setup()` 中 `Serial.begin`、`delay(50)`、`[boot] start`、`i18n::begin()` 之后立即 `currentBatteryVoltage = readBatteryVoltage();`。发布 BIN 已重新编译，SHA256 已更新（`release/SHA256SUMS.txt`）。对**新发布镜像**的纯净 QEMU 运行（无 gdb、无任何干预）：协处理器异常消失，下一个失败是第 3 步的 LEDC 除零（`qemu_logs/06_…`）；仅绕过 LEDC 时走到第 4 步，打印横幅后因无蓝牙控制器断言（`qemu_logs/07_…`）。
 
-### 真机是否受影响？——**UNKNOWN，不能下结论**
+### 这次改动的依据、风险与真机影响——**真机效果 UNKNOWN**
 
-- 支持“真机也有风险”的事实：IDF 4.4.5 源码明确写着线程外的协处理器异常“不支持”，该写法自 v1.7.0 起就在上游。
-- 反对“真机一定崩溃”的事实：上游发行固件在真机上被大量使用；QEMU 对 CPENABLE 复位值/ROM 行为的模拟与真机可能不同，我**无法在云端确认**真机的 `CPENABLE` 状态。
-- 因此：**不修改发布固件**；是否采用 `optional-0002` 需要在真机上先用官方固件验证。该补丁的行为差异：电池电压的首次读取从“C++ 静态初始化时（Arduino 初始化之前）”移到 `setup()` 开头（`Serial.begin`、`i18n::begin` 之后、状态栏后台任务启动之前），其余用到 `currentBatteryVoltage` 的位置都在这之后。
+- 依据：IDF 4.4.5 源码（`xtensa_vectors.S`）明确“线程外的协处理器异常不支持”，Arduino 的 SDK 配置未启用 `CONFIG_FREERTOS_FPU_IN_ISR`；该写法自上游 v1.7.0 起就存在。把浮点和 ADC 调用移到调度器已运行的 `setup()` 里是对这一限制的防御性修复。
+- 行为差异（仅此一处）：电池电压的**首次读取时机**，从“C++ 静态初始化时（Arduino 初始化之前）”改为 `setup()` 开头。`currentBatteryVoltage` 的所有使用点（菜单重绘、状态栏、关于页）都在 `setup()` 之后；状态栏后台任务在 `setup()` 稍后才启动，此时变量已是真实读数。`readBatteryVoltage()` 的内容未改。
+- **不能保证的事：** 我**无法在云端确认**真机在原写法下是否真的会崩溃（官方固件被广泛使用，QEMU 对 `CPENABLE` 复位值的模拟可能与真机不同）。因此这次改动**不是**“已证实修复了真机故障”，只是“消除了一个 IDF 明确不支持的用法，并在 QEMU 中验证消除了对应的 panic”。若真机上官方写法本来就正常，这个改动应当也正常，但**需要真机确认首次电池读数/ADC 衰减设置没有变化**。
+- 回退：把 `ESP32-DIV.ino` 里这两处还原（`apply_integration.py` 中对应的两条锚点编辑），重新编译即可。
 
 ## 4. 第 3、4 步
 
@@ -95,7 +97,7 @@ QEMU=... GDB=xtensa-esp32s3-elf-gdb ./run_qemu_gdb.sh /tmp/zh16.bin build/ESP32-
 
 ## 8. 仍需真机验证
 
-1. 官方 v1.7.2 固件在真机上是否在全局构造阶段触发协处理器异常（若是，`optional-0002` 是必须的；若否，保持现状）。
+1. 真机上：电池读数与改动前一致（首次读取时机改到了 `setup()`），启动正常；并（可选）用官方 v1.7.2 固件确认它在真机上是否本来就能通过全局构造阶段。
 2. 屏幕显示、触摸、PCF8574 按键、背光、SD 卡、CC1101/NRF24/PN532/GPS 等全部外设与子菜单。
 3. 语言切换界面与重启后语言保存（NVS）在真机上的实际表现。
 4. 中文文本在 ILI9341 上的实际排版（溢出、对齐）。

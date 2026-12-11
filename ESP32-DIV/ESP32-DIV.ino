@@ -822,7 +822,7 @@ static void runBleDuckyFeature() {
 #endif
 }
 
-float currentBatteryVoltage = readBatteryVoltage();
+float currentBatteryVoltage = 0.0f;  // zh-CN: was readBatteryVoltage(); FPU/ADC must not run in a static initializer (scheduler not started), assigned at the top of setup()
 unsigned long last_interaction_time = 0;
 
 int last_menu_index = -1;
@@ -4509,6 +4509,7 @@ void setup() {
   delay(50);
   Serial.println("[boot] start");
   i18n::begin();  // zh-CN: load saved UI language
+  currentBatteryVoltage = readBatteryVoltage();  // zh-CN: moved here from the static initializer above
 
 #if !BOARD_HAS_ESP32S3
   // Weak USB / backlight load can brownout classic ESP32 during intro.

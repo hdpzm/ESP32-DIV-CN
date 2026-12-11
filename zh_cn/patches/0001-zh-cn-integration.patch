@@ -1,5 +1,5 @@
 diff --git a/ESP32-DIV/ESP32-DIV.ino b/ESP32-DIV/ESP32-DIV.ino
-index d3034f0..ddfc8b6 100644
+index d3034f0..7676591 100644
 --- a/ESP32-DIV/ESP32-DIV.ino
 +++ b/ESP32-DIV/ESP32-DIV.ino
 @@ -18,7 +18,7 @@
@@ -11,11 +11,21 @@ index d3034f0..ddfc8b6 100644
  
  PCF8574 pcf(PCF8574_I2C_ADDR);
  
-@@ -4508,6 +4508,7 @@ void setup() {
+@@ -822,7 +822,7 @@ static void runBleDuckyFeature() {
+ #endif
+ }
+ 
+-float currentBatteryVoltage = readBatteryVoltage();
++float currentBatteryVoltage = 0.0f;  // zh-CN: was readBatteryVoltage(); FPU/ADC must not run in a static initializer (scheduler not started), assigned at the top of setup()
+ unsigned long last_interaction_time = 0;
+ 
+ int last_menu_index = -1;
+@@ -4508,6 +4508,8 @@ void setup() {
    Serial.begin(115200);
    delay(50);
    Serial.println("[boot] start");
 +  i18n::begin();  // zh-CN: load saved UI language
++  currentBatteryVoltage = readBatteryVoltage();  // zh-CN: moved here from the static initializer above
  
  #if !BOARD_HAS_ESP32S3
    // Weak USB / backlight load can brownout classic ESP32 during intro.

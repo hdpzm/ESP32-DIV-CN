@@ -1,5 +1,6 @@
 # Diagnostic nudges for QEMU. The firmware image is untouched.
-# (a) QEMU resets CPENABLE=0 and nothing in the boot chain sets it; the FPU is used by a global
+# (a) [only needed for the OFFICIAL image or builds without the static-init fix; the release firmware no longer needs it]
+#     QEMU resets CPENABLE=0 and nothing in the boot chain sets it; the FPU is used by a global
 #     constructor before the FreeRTOS scheduler runs (IDF panics there: "Coprocessor exception outside a thread").
 hbreak *0x403c98d4          # 2nd-stage bootloader entry (same address in the official image and in this build)
 continue

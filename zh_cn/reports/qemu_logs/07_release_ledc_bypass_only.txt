@@ -1,6 +1,6 @@
-# diagnostic build (static-init FPU call removed; NOT shipped), NO CPENABLE preset, LEDC bypass only
+# RELEASE image, LEDC bypass only (NO CPENABLE nudge): reaches the firmware banner, then QEMU has no Bluetooth controller
 entry 0x403c98d4
-E (440) esp_core_dump_flash: Incorrect size of core dump image: -65536
+E (435) esp_core_dump_flash: Incorrect size of core dump image: -65536
 [boot] start
 ==================================
 ESP32-DIV

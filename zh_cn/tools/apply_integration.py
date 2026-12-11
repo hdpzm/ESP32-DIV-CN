@@ -33,7 +33,11 @@ for f in ['Touchscreen.cpp', 'ducky.cpp', 'bleconfig.h', 'config.h', 'subconfig.
     edit(f, [('extern TFT_eSPI tft;', INC + 'extern TftCn tft;', 1)])
 edit('ESP32-DIV.ino', [
     ('TFT_eSPI tft = TFT_eSPI();', 'TftCn tft;  // zh-CN: localised TFT_eSPI (was: TFT_eSPI tft = TFT_eSPI();)', 1),
-    ('  Serial.println("[boot] start");\n', '  Serial.println("[boot] start");\n  i18n::begin();  // zh-CN: load saved UI language\n', 1),
+    ('  Serial.println("[boot] start");\n', '  Serial.println("[boot] start");\n  i18n::begin();  // zh-CN: load saved UI language\n  currentBatteryVoltage = readBatteryVoltage();  // zh-CN: moved here from the static initializer above\n', 1),
+    # FPU (and ADC) use in a C++ static initializer runs before the FreeRTOS scheduler: IDF treats a
+    # coprocessor exception outside a thread as fatal (xtensa_vectors.S, .L_xt_coproc_invalid)
+    ('float currentBatteryVoltage = readBatteryVoltage();',
+     'float currentBatteryVoltage = 0.0f;  // zh-CN: was readBatteryVoltage(); FPU/ADC must not run in a static initializer (scheduler not started), assigned at the top of setup()', 1),
 ])
 
 # 2. text that is wrapped / truncated by upstream helpers must be translated *before* it is measured -
